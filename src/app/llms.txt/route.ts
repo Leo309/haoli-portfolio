@@ -12,9 +12,11 @@ export async function GET() {
   const lines = [
     `# ${profile.name}`,
     "",
-    `> ${profile.name} is an AI engineer in ${profile.location}, Canada. ${profile.subline}`,
+    // Third person throughout: profile.subline is written as "I ...", which reads
+    // wrong after a sentence about Hao, so it isn't reused here.
+    `> ${profile.name} is an AI engineer in ${profile.location}, Canada. He builds AI tools and automations that save businesses time and money.`,
     "",
-    `He runs Skynex Digital (https://skynexdigital.com/) and is ${profile.availability.toLowerCase()}.`,
+    `He runs Skynex Digital (https://skynexdigital.com/). Availability: ${profile.availability}.`,
     "",
     "## Case studies",
     "",
