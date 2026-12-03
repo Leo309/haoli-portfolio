@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/next";
+import Script from "next/script";
 import { Geist, Geist_Mono } from "next/font/google";
 import AskPanel from "@/components/AskPanel";
 import ContactPanel from "@/components/ContactPanel";
 import Panel from "@/components/Panel";
 import { PanelProvider } from "@/components/PanelProvider";
 import { profile } from "@/lib/site";
+import { GA_MEASUREMENT_ID } from "@/lib/seo";
 import "./globals.css";
 
 const geist = Geist({ subsets: ["latin"], variable: "--font-geist" });
@@ -45,6 +47,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </Panel>
         </PanelProvider>
         <Analytics />
+        {/* Google Analytics 4, loaded after the page is interactive so it never
+            delays the first paint. Vercel Analytics stays until the site moves
+            to Cloudflare. */}
+        <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`} strategy="afterInteractive" />
+        <Script id="ga4-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', '${GA_MEASUREMENT_ID}');`}
+        </Script>
       </body>
     </html>
   );
