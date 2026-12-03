@@ -2,13 +2,14 @@ import { describe, expect, it } from "vitest";
 import sitemap from "./sitemap";
 
 describe("sitemap", () => {
-  it("lists the home page, every case study and every lab post", () => {
+  it("lists the home page, every case study, every lab post and the privacy policy", () => {
     expect(sitemap().map((entry) => entry.url)).toEqual([
       "https://haoli.ai",
       "https://haoli.ai/work/manufacturer-data-strategy",
       "https://haoli.ai/work/dtc-cold-email",
       "https://haoli.ai/work/influencer-crm",
       "https://haoli.ai/lab/why-i-removed-rag",
+      "https://haoli.ai/privacy",
     ]);
   });
 });
