@@ -7,6 +7,7 @@ import WhyIBuild from "@/components/sections/WhyIBuild";
 import Experience from "@/components/sections/Experience";
 import { getCases } from "@/lib/content";
 import { personJsonLd } from "@/lib/seo";
+import Link from "next/link";
 import type { Metadata } from "next";
 
 // Canonical is set per page: one in the root layout would be inherited by every
@@ -43,7 +44,12 @@ export default function Home() {
         <Reveal>
           <Experience />
         </Reveal>
-        <footer className="pt-6 text-[12.5px] text-muted">© Hao Li</footer>
+        <footer className="pt-6 text-[12.5px] text-muted">
+          © Hao Li ·{" "}
+          <Link href="/privacy" className="hover:text-accent">
+            Privacy
+          </Link>
+        </footer>
       </main>
     </div>
   );
