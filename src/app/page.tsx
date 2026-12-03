@@ -6,6 +6,14 @@ import Lab from "@/components/sections/Lab";
 import WhyIBuild from "@/components/sections/WhyIBuild";
 import Experience from "@/components/sections/Experience";
 import { getCases } from "@/lib/content";
+import { personJsonLd } from "@/lib/seo";
+import type { Metadata } from "next";
+
+// Canonical is set per page: one in the root layout would be inherited by every
+// case and lab page and mark them all as copies of the home page.
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
   // Read at build time: the home page is statically generated
@@ -13,6 +21,11 @@ export default function Home() {
 
   return (
     <div className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:flex lg:gap-12 lg:px-12">
+      {/* Structured data about Hao. "<" is escaped so the JSON can never close the tag. */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd()).replace(/</g, "\\u003c") }}
+      />
       <Sidebar />
       <main className="flex min-w-0 flex-1 flex-col gap-10 pt-12 pb-10 lg:py-20">
         <Reveal>

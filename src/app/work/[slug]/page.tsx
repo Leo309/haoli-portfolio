@@ -24,6 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: study.summary,
     // A page-level openGraph replaces the root one, so the preview image must be named again
     openGraph: { title: study.title, description: study.summary, url: `/work/${slug}`, images: ["/opengraph-image"] },
+    alternates: { canonical: `/work/${slug}` },
     twitter: { card: "summary_large_image" },
   };
 }
