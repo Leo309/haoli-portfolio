@@ -2,7 +2,7 @@
 import { cleanup, render, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
 import type { CaseStudy } from "@/lib/content";
-import { products } from "@/lib/site";
+import { products, STATUS_LABEL } from "@/lib/site";
 import StatusLabel from "@/components/StatusLabel";
 import ClientResults from "./ClientResults";
 import Products from "./Products";
@@ -47,7 +47,10 @@ describe("Products", () => {
 
   it("labels each product's status in text", () => {
     render(<Products />);
-    const geograde = screen.getByRole("link", { name: /GeoGrade/ });
-    expect(within(geograde).getByText("Paused")).toBeTruthy();
+    // Status must be readable as words, not only as a colored dot
+    for (const p of products) {
+      const card = screen.getByRole("link", { name: new RegExp(p.name) });
+      expect(within(card).getByText(STATUS_LABEL[p.status])).toBeTruthy();
+    }
   });
 });

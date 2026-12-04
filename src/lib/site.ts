@@ -60,7 +60,7 @@ export const links = {
 export const products: Product[] = [
   {
     name: "GeoGrade",
-    status: "paused",
+    status: "live",
     description: "Does ChatGPT recommend your clinic? AI search visibility audits for local businesses.",
     url: "https://geograde.ai",
     displayUrl: "geograde.ai",
@@ -75,20 +75,12 @@ export const products: Product[] = [
     tile: { letter: "C", bg: "#f6e7ea", fg: "#9a3b52" },
   },
   {
-    name: "Real Return Analyzer",
+    name: "Paper Rich",
     status: "live",
     description: "What your money really earned after inflation, across 7 economies.",
-    url: "https://realreturns.skynexdigital.com",
-    displayUrl: "realreturns.skynexdigital.com",
-    tile: { letter: "R", bg: "#e6eef8", fg: "#2f5f9e" },
-  },
-  {
-    name: "CollabZen",
-    status: "paused",
-    description: "Partner CRM for DTC brands. Built 0 → 1 and launched.",
-    url: "https://collabzen.ai",
-    displayUrl: "collabzen.ai",
-    tile: { letter: "C", bg: "#f3ece4", fg: "#8a5a2b" },
+    url: "https://paperrich.app",
+    displayUrl: "paperrich.app",
+    tile: { letter: "P", bg: "#e6eef8", fg: "#2f5f9e" },
   },
 ];
 

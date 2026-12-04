@@ -2,7 +2,7 @@
 
 Hao built all of these products through Skynex Digital.
 
-## GeoGrade (paused)
+## GeoGrade (live)
 
 Website: geograde.ai
 
@@ -24,33 +24,18 @@ Website: geograde.ai
 
 **Stack**: Python, FastAPI, FastMCP, Claude Managed Agents, Supabase Postgres, Cloudflare (Pages, R2), Resend, Telegram, Next.js 16.
 
-**Status**: paused.
+**Status**: live, as a done-for-you service for Vancouver service businesses.
 
-- The free audit tier was built and validated end to end.
-- The paid tier was not finished before Hao paused the product.
+- The free audit tier of the agent above was built and validated end to end.
+- The agent is offline for now: free checks requested on geograde.ai are answered by hand.
 
-## Real Return Analyzer (live)
+## Paper Rich (live)
 
-Website: realreturns.skynexdigital.com · GitHub: github.com/Leo309/Real-Return-Analyzer
+Website: paperrich.app · GitHub: github.com/Leo309/paper-rich
 
-Real Return Analyzer is a financial education web app. It uses historical data from 7 major economies (1970–2024) to show how inflation erodes purchasing power, and what different investments really returned after inflation. It is available in English, Chinese and French.
+Paper Rich (formerly Real Return Analyzer) is a financial education web app. It uses historical data from 7 major economies (1970–2024) to show how inflation erodes purchasing power, and what different investments really returned after inflation. It is available in English, Chinese and French.
 
 **Stack**: Next.js, React, TypeScript, Chart.js, Zustand.
-
-## CollabZen (paused)
-
-Website: collabzen.ai
-
-CollabZen is partner management software for SMBs and DTC brands. It covers:
-
-- influencer and affiliate partner tracking
-- project management
-- deliverable performance monitoring
-- automated email reminders
-
-Hao built it from 0 to 1 and launched it in production. It is currently paused.
-
-**Stack**: Next.js, TypeScript, Supabase, Stripe, Tailwind CSS.
 
 ## CrushWatch (live)
 
