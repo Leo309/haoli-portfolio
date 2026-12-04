@@ -3,7 +3,7 @@ title: "Replacing spreadsheets with a custom CRM"
 client: "Influencer teams · operations"
 metric: "10+ hrs"
 metricLabel: "saved per client, every month"
-summary: "Replaced spreadsheets with a custom CRM that became CollabZen."
+summary: "Replaced influencer-tracking spreadsheets with a custom CRM."
 order: 3
 ---
 
@@ -17,8 +17,6 @@ I built a CRM made for that job, from 0 to 1:
 
 - Excel import and export, plus bulk operations, so onboarding was fast
 - Status updates, grouping and structured records instead of free-form cells
-
-It later became CollabZen, a partner management product, which is now paused.
 
 ## The result
 

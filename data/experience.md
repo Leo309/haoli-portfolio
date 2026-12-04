@@ -6,7 +6,7 @@ Hao works full-time as Data Analysis and Research Officer for the Reaching Home 
 
 ## Skynex Digital: Founder (February 2025 – present)
 
-Hao founded Skynex Digital (skynexdigital.com), his one-person company, and runs it alongside his full-time role. It builds AI products and delivers AI, automation, data and growth work for clients. Its products include GeoGrade, Real Return Analyzer and CollabZen. See the Products document for details.
+Hao founded Skynex Digital (skynexdigital.com), his one-person company, and runs it alongside his full-time role. It builds AI products and delivers AI, automation, data and growth work for clients. Its products include GeoGrade, Paper Rich and CrushWatch. See the Products document for details.
 
 ### Client work: data platform strategy for a knitwear manufacturer with over $100M in revenue (ongoing)
 
@@ -18,9 +18,9 @@ Hao founded Skynex Digital (skynexdigital.com), his one-person company, and runs
 
 Hao designed targeted cold-email sequences with automated follow-up workflows for DTC brand clients. They reached an 80% open rate and a 25% reply rate, which generated high-intent leads and grew the client pipeline.
 
-### Client work: custom CRM replacing spreadsheets (0 → 1), which became CollabZen
+### Client work: custom CRM replacing spreadsheets (0 → 1)
 
-DTC brand owners were tracking influencer partnerships in Excel. Hao built a full-stack CRM (Next.js + PostgreSQL) to replace it. It later became the CollabZen product, which is now paused:
+DTC brand owners were tracking influencer partnerships in Excel. Hao built a full-stack CRM (Next.js + PostgreSQL) to replace it:
 
 - It manages metadata for influencers with more than 10M total followers.
 - It saves each client more than 10 hours a month of manual work.
