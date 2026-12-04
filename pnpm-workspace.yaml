@@ -1,0 +1,8 @@
+# pnpm does not run dependencies' install scripts unless they are listed here.
+# Install scripts are a common way for a compromised package to run code on
+# your machine, so each one is allowed by name:
+#   sharp          checks for its prebuilt image library (used by next/image)
+#   unrs-resolver  checks for its native binary (used by ESLint's import resolver)
+allowBuilds:
+  sharp: true
+  unrs-resolver: true
