@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
+import FilmLoop from "@/components/FilmLoop";
 import { OpenPanelButton } from "@/components/PanelProvider";
 import {
   bets,
@@ -140,16 +141,30 @@ export default async function FilmsPage() {
         <div className="border-t border-film-ink" />
 
         <div className="grid lg:grid-cols-[2fr_1fr_1fr]">
-          <section className="py-7 lg:pr-8 lg:pb-9">
-            <p className={SLUG}>The lead</p>
-            <h2 className={`${DISPLAY} mt-2.5 text-[52px] leading-[0.96] sm:text-[clamp(52px,6.4vw,96px)]`}>
-              One prompt in. One film out. Every number in print.
-            </h2>
-            <p className="mt-5 text-[19px] leading-normal sm:columns-2 sm:gap-7">
-              A one-person channel publishes short vertical films drawn and voiced entirely by code. Each morning a
-              scheduled agent reads the three platforms and this page reprints itself. Nothing here is rounded up, and
-              the misses are logged next to the hits.
-            </p>
+          <section className="flex flex-col gap-7 py-7 sm:flex-row sm:items-start lg:pr-8 lg:pb-9">
+            <div className="min-w-0 flex-1">
+              <p className={SLUG}>The lead</p>
+              <h2 className={`${DISPLAY} mt-2.5 text-[48px] leading-[0.96] sm:text-[clamp(44px,5vw,76px)]`}>
+                One prompt in. One film out. Every number in print.
+              </h2>
+              <p className="mt-5 text-[19px] leading-normal">
+                A one-person channel publishes short vertical films drawn and voiced entirely by code. Each morning a
+                scheduled agent reads the three platforms and this page reprints itself. Nothing here is rounded up,
+                and the misses are logged next to the hits.
+              </p>
+            </div>
+            {/* The page's one moving picture: a few seconds from three films, cut by hand */}
+            <figure className="w-[58%] max-w-[230px] shrink-0 self-center sm:w-[200px] sm:-rotate-2 sm:self-start lg:w-[210px]">
+              <FilmLoop
+                src="/films/hero-loop.mp4"
+                poster="/films/hero-loop.jpg"
+                className="aspect-[9/16] w-full border-[3px] border-film-ink bg-film-ink object-cover shadow-[8px_8px_0_var(--color-film-ink)]"
+              />
+              <figcaption className={`${SLUG} mt-4 flex justify-between text-[11px]`}>
+                <span>Now playing</span>
+                <span>Muted</span>
+              </figcaption>
+            </figure>
           </section>
 
           <section className="border-t border-film-ink py-7 lg:border-t-0 lg:border-l lg:px-7 lg:pb-9">

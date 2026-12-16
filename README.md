@@ -38,6 +38,7 @@ Pages and AskHao read the same Markdown, so there is one source of truth. `npm t
 
 - **Numbers (automatic):** the channel's daily stats job fills in a Markdown post log on Hao's machine. `node scripts/films/build-stats.mjs` turns that log and the film folders into `src/lib/films-snapshot.json` and copies each new poster to `public/films/`. It refuses to write when the result looks like a misread (total plays fall, jump 50×, or films disappear). `--check` parses and prints without writing.
 - **Publishing:** `scripts/films/publish.sh` runs the builder in its own clone and pushes the new snapshot to `main`, which redeploys the site. The channel's daily stats job calls it once a day.
+- **Front-page clip (manual):** `public/films/hero-loop.mp4` is a 9-second silent montage cut by hand with ffmpeg (360×640, about 140 KB). It plays only for visitors who have not asked for reduced motion.
 - **Words (manual):** the bets and their verdicts live in `src/lib/films.ts` and are edited by hand after the weekly review.
 - **Matching films:** `scripts/films/film-map.json` maps a log title to a film folder. A new film needs no entry when its log cell starts with the folder name in backticks.
 - **Serving:** the page and the home-page card read the bundled snapshot. If `FILMS_STATS_URL` is set, they fetch that JSON instead (cached for an hour) and fall back to the bundled one when the fetch fails.
