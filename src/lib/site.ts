@@ -102,10 +102,10 @@ export const lab: LabEntry[] = [
   },
   {
     date: "2026-09",
-    title: "Claude Prompt Films",
-    description: "One prompt becomes a 90-second film",
+    title: "haoli.ai Films",
+    description: "Short films made in code, with every play count public",
     status: "live",
-    href: "https://github.com/Leo309/claude-prompt-films",
+    href: "/films",
   },
   {
     date: "2026-03",

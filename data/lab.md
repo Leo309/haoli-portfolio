@@ -21,18 +21,21 @@ AskHao is the agent on haoli.ai.
 
 **When RAG would come back**: if the knowledge base outgrows the context window, changes constantly, or needs per-user access control.
 
-## Claude Prompt Films (2026-09)
+## haoli.ai Films (2026-09, ongoing)
 
-GitHub: github.com/Leo309/claude-prompt-films
+Dashboard: haoli.ai/films
 
-One prompt becomes a finished 90-second film:
+haoli.ai Films is Hao's short-video channel on TikTok, Instagram Reels and YouTube Shorts. Every film is made in code:
 
-- Claude Code researches and sources the facts, designs the film and writes the animation in HTML Canvas.
-- It synthesizes the soundtrack with the Web Audio API.
-- It then reviews its own contact sheets until the frames are clean.
-- No video models, stock footage or samples are used.
+- Claude Code researches and sources the facts, designs the film and writes the animation and the sound as code.
+- No video models or stock footage are used. Narration is a synthetic voice.
+- Hao reviews every film on his phone before it is posted. Nothing is posted without his approval.
 
-The series has five episodes so far, including LeBron James, Cristiano Ronaldo, Lionel Messi and Shohei Ohtani. Each one renders in 16:9 and 9:16 from the same code.
+The channel runs as a daily loop of scheduled agents: one ranks topics by what people are searching for, one reads the play counts from the three platforms each morning, and a weekly review turns the numbers into one change to test.
+
+The play counts are public. The page at haoli.ai/films shows the current totals, every film and the bets Hao has made about what works, including the ones that turned out wrong. For current numbers, point people to that page rather than quoting a figure.
+
+The project started in September 2026 as Claude Prompt Films (github.com/Leo309/claude-prompt-films), a series of 90-second sports films where one prompt became a finished film.
 
 ## TikTok → ad video pipeline (2026-03)
 

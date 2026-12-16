@@ -1,0 +1,1076 @@
+{
+  "generatedAt": "2026-12-16T23:05:38.584Z",
+  "totals": {
+    "plays": 501341,
+    "films": 42,
+    "posts": 124,
+    "byPlatform": {
+      "tiktok": 29185,
+      "reels": 457451,
+      "shorts": 14705
+    }
+  },
+  "films": [
+    {
+      "slug": "jacky-liang-42-seconds",
+      "title": "Jacky Liang: 42 seconds",
+      "style": null,
+      "series": null,
+      "poster": "/films/jacky-liang-42-seconds.jpg",
+      "date": "2026-12-13",
+      "plays": {
+        "tiktok": 418,
+        "reels": 1690,
+        "shorts": 193
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7718900630856682759",
+        "reels": "https://www.instagram.com/haoli.ai/reel/Dg504jMvRDP/",
+        "shorts": "https://youtube.com/shorts/HRNbGtm0zsI"
+      },
+      "likes": 102,
+      "comments": 3,
+      "number": 42,
+      "total": 2301,
+      "best": {
+        "platform": "reels",
+        "plays": 1690
+      }
+    },
+    {
+      "slug": "show-up-madd",
+      "title": "After Jacky Liang: one mother changed the law",
+      "style": "Urban Sketch · Pen & Wash",
+      "series": null,
+      "poster": "/films/show-up-madd.jpg",
+      "date": "2026-12-10",
+      "plays": {
+        "tiktok": 218,
+        "reels": 201,
+        "shorts": 53
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7717864080245148948",
+        "reels": "https://www.instagram.com/haoli.ai/reel/Dgyoj2TPz1u/",
+        "shorts": "https://youtube.com/shorts/Z0oTWDpZids"
+      },
+      "likes": 15,
+      "comments": 1,
+      "number": 41,
+      "total": 472,
+      "best": {
+        "platform": "tiktok",
+        "plays": 218
+      }
+    },
+    {
+      "slug": "jacky-liang-10-million",
+      "title": "Jacky Liang: 130,000 strangers gave $10 million",
+      "style": null,
+      "series": null,
+      "poster": "/films/jacky-liang-10-million.jpg",
+      "date": "2026-12-09",
+      "plays": {
+        "tiktok": 1273,
+        "reels": 10548,
+        "shorts": 129
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7717478907452132628",
+        "reels": "https://www.instagram.com/haoli.ai/reel/Dgv9fftPCZU/",
+        "shorts": "https://youtube.com/shorts/qAWVGVFuZyI"
+      },
+      "likes": 573,
+      "comments": 34,
+      "number": 40,
+      "total": 11950,
+      "best": {
+        "platform": "reels",
+        "plays": 10548
+      }
+    },
+    {
+      "slug": "jacky-liang-mother",
+      "title": "Jacky Liang's mother still doesn't know",
+      "style": "Urban Sketch · Pen & Wash",
+      "series": null,
+      "poster": "/films/jacky-liang-mother.jpg",
+      "date": "2026-12-08",
+      "plays": {
+        "tiktok": 1478,
+        "reels": 434057,
+        "shorts": 122
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7717094387930434837",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DgtSxYUh2hV/",
+        "shorts": "https://youtube.com/shorts/86BYSOHc32o"
+      },
+      "likes": 31424,
+      "comments": 546,
+      "number": 39,
+      "total": 435657,
+      "best": {
+        "platform": "reels",
+        "plays": 434057
+      }
+    },
+    {
+      "slug": "jacky-liang-18-months",
+      "title": "18 months for murder? The Jacky Liang case, explained",
+      "style": null,
+      "series": null,
+      "poster": "/films/jacky-liang-18-months.jpg",
+      "date": "2026-12-08",
+      "plays": {
+        "tiktok": 1704,
+        "reels": 2191,
+        "shorts": 1265
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7717027474181197076",
+        "reels": "https://www.instagram.com/haoli.ai/reel/Dgs0K92PBbB/",
+        "shorts": "https://youtube.com/shorts/fqmizgUO2Y8"
+      },
+      "likes": 57,
+      "comments": 13,
+      "number": 38,
+      "total": 5160,
+      "best": {
+        "platform": "reels",
+        "plays": 2191
+      }
+    },
+    {
+      "slug": "jacky-liang-march",
+      "title": "Why did thousands march for Jacky Liang?",
+      "style": null,
+      "series": null,
+      "poster": "/films/jacky-liang-march.jpg",
+      "date": "2026-12-07",
+      "plays": {
+        "tiktok": 1113,
+        "reels": 130,
+        "shorts": 1652
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7716681426179050758",
+        "reels": "https://www.instagram.com/haoli.ai/reel/Dgqan3SPpk9/",
+        "shorts": "https://youtube.com/shorts/isKc6x3VwEo"
+      },
+      "likes": 45,
+      "comments": 10,
+      "number": 37,
+      "total": 2895,
+      "best": {
+        "platform": "shorts",
+        "plays": 1652
+      }
+    },
+    {
+      "slug": "whittingham-fired",
+      "title": "Michigan fired Kyle Whittingham after 12 games. Why?",
+      "style": null,
+      "series": null,
+      "poster": "/films/whittingham-fired.jpg",
+      "date": "2026-12-06",
+      "plays": {
+        "tiktok": 286,
+        "reels": 133,
+        "shorts": 125
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7716252207909211393",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DgnczUfPOLk/",
+        "shorts": "https://youtube.com/shorts/srOmRwyLQic"
+      },
+      "likes": 10,
+      "comments": 1,
+      "number": 36,
+      "total": 544,
+      "best": {
+        "platform": "tiktok",
+        "plays": 286
+      }
+    },
+    {
+      "slug": "bitcoin-musk",
+      "title": "Bitcoin fell under $41,000. What did Elon Musk say?",
+      "style": null,
+      "series": null,
+      "poster": "/films/bitcoin-musk.jpg",
+      "date": "2026-12-05",
+      "plays": {
+        "tiktok": 507,
+        "reels": 151,
+        "shorts": 53
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7715864249947475207",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DgkwhtyvF7b/",
+        "shorts": "https://youtube.com/shorts/KVb47TBsA2c"
+      },
+      "likes": 5,
+      "comments": 3,
+      "number": 35,
+      "total": 711,
+      "best": {
+        "platform": "tiktok",
+        "plays": 507
+      }
+    },
+    {
+      "slug": "jensen-oath",
+      "title": "Jensen Huang finally said it under oath",
+      "style": null,
+      "series": null,
+      "poster": "/films/jensen-oath.jpg",
+      "date": "2026-12-04",
+      "plays": {
+        "tiktok": 813,
+        "reels": 1217,
+        "shorts": 1319
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7715537901584502024",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DgiflVwP1uR/",
+        "shorts": "https://youtube.com/shorts/m8QaanrcYak"
+      },
+      "likes": 23,
+      "comments": 2,
+      "number": 34,
+      "total": 3349,
+      "best": {
+        "platform": "shorts",
+        "plays": 1319
+      }
+    },
+    {
+      "slug": "bitcoin-crash",
+      "title": "Why is Bitcoin crashing?",
+      "style": "Stick-figure Explainer",
+      "series": null,
+      "poster": "/films/bitcoin-crash.jpg",
+      "date": "2026-12-03",
+      "plays": {
+        "tiktok": 395,
+        "reels": 119,
+        "shorts": 5
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7715110625524894977",
+        "reels": "https://www.instagram.com/haoli.ai/reel/Dgfh2Y1P154/",
+        "shorts": "https://youtube.com/shorts/pCCLt8xhuHI"
+      },
+      "likes": 4,
+      "comments": 1,
+      "number": 33,
+      "total": 519,
+      "best": {
+        "platform": "tiktok",
+        "plays": 395
+      }
+    },
+    {
+      "slug": "buffett-160b",
+      "title": "Who gets Warren Buffett's $160 billion?",
+      "style": "Caption News",
+      "series": null,
+      "poster": "/films/buffett-160b.jpg",
+      "date": "2026-12-02",
+      "plays": {
+        "tiktok": 921,
+        "reels": 136,
+        "shorts": 1126
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7714778815276272917",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DgdOdPqv2BK/",
+        "shorts": "https://youtube.com/shorts/JXSnTNLeIVw"
+      },
+      "likes": 21,
+      "comments": 3,
+      "number": 32,
+      "total": 2183,
+      "best": {
+        "platform": "shorts",
+        "plays": 1126
+      }
+    },
+    {
+      "slug": "jensen-congress",
+      "title": "Why is Jensen Huang testifying before Congress?",
+      "style": "Caption News",
+      "series": null,
+      "poster": "/films/jensen-congress.jpg",
+      "date": "2026-12-01",
+      "plays": {
+        "tiktok": 223,
+        "reels": 122,
+        "shorts": 33
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7714447959907126549",
+        "reels": "https://www.instagram.com/haoli.ai/reel/Dga7g9rPirb/",
+        "shorts": "https://youtube.com/shorts/dlKyxHuAZkQ"
+      },
+      "likes": 5,
+      "comments": 1,
+      "number": 31,
+      "total": 378,
+      "best": {
+        "platform": "tiktok",
+        "plays": 223
+      }
+    },
+    {
+      "slug": "mlb-lockout",
+      "title": "MLB's contract expires at 11:59 tonight. When does the lockout start?",
+      "style": "Stick-figure Explainer",
+      "series": null,
+      "poster": "/films/mlb-lockout.jpg",
+      "date": "2026-12-01",
+      "plays": {
+        "tiktok": 459,
+        "reels": 528,
+        "shorts": 24
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7714447597435456789",
+        "reels": "https://www.instagram.com/haoli.ai/reel/Dga7WTYvYMm/",
+        "shorts": "https://youtube.com/shorts/vr2EPhgW9gU"
+      },
+      "likes": 9,
+      "comments": 1,
+      "number": 30,
+      "total": 1011,
+      "best": {
+        "platform": "reels",
+        "plays": 528
+      }
+    },
+    {
+      "slug": "db-cooper",
+      "title": "How did D.B. Cooper vanish from a plane?",
+      "style": "60s Spy Title Sequence",
+      "series": null,
+      "poster": "/films/db-cooper.jpg",
+      "date": "2026-12-01",
+      "plays": {
+        "tiktok": 189,
+        "reels": 122,
+        "shorts": 5
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7714429635521531157",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DgazajUvFYH/",
+        "shorts": "https://youtube.com/shorts/pc3LGVnBKVE"
+      },
+      "likes": 7,
+      "comments": 1,
+      "number": 29,
+      "total": 316,
+      "best": {
+        "platform": "tiktok",
+        "plays": 189
+      }
+    },
+    {
+      "slug": "tua-cut",
+      "title": "Why did the Falcons cut Tua?",
+      "style": "Caption News",
+      "series": null,
+      "poster": "/films/tua-cut.jpg",
+      "date": "2026-11-30",
+      "plays": {
+        "tiktok": 314,
+        "reels": 144,
+        "shorts": 104
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7714026006557838599",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DgYAL2_PMej/",
+        "shorts": "https://youtube.com/shorts/1AUVHDXCbQE"
+      },
+      "likes": 7,
+      "comments": 1,
+      "number": 28,
+      "total": 562,
+      "best": {
+        "platform": "tiktok",
+        "plays": 314
+      }
+    },
+    {
+      "slug": "luka-shoved",
+      "title": "Luka Dončić got shoved by a fan. Who was wrong?",
+      "style": "Caption News",
+      "series": null,
+      "poster": "/films/luka-shoved.jpg",
+      "date": "2026-11-29",
+      "plays": {
+        "tiktok": 790,
+        "reels": 163,
+        "shorts": 7
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7713722990088719634",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DgV5mC_vs5l/",
+        "shorts": "https://youtube.com/shorts/ObvFOIEG710"
+      },
+      "likes": 2,
+      "comments": 1,
+      "number": 27,
+      "total": 960,
+      "best": {
+        "platform": "tiktok",
+        "plays": 790
+      }
+    },
+    {
+      "slug": "macys-postponed",
+      "title": "Macy's parade postponed for the first time in 100 years. Why?",
+      "style": "Mid-century Cartoon",
+      "series": null,
+      "poster": "/films/macys-postponed.jpg",
+      "date": "2026-11-27",
+      "plays": {
+        "tiktok": 226,
+        "reels": 650,
+        "shorts": 110
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7712917223773441298",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DgQTy11vbWI/",
+        "shorts": "https://youtube.com/shorts/cQMCBDvWZ_k"
+      },
+      "likes": 12,
+      "comments": 1,
+      "number": 26,
+      "total": 986,
+      "best": {
+        "platform": "reels",
+        "plays": 650
+      }
+    },
+    {
+      "slug": "iowa-zero-lead",
+      "title": "How did Iowa's blast leave no lead in the air?",
+      "style": "Stick-figure Explainer",
+      "series": null,
+      "poster": "/films/iowa-zero-lead.jpg",
+      "date": "2026-11-25",
+      "plays": {
+        "tiktok": 586,
+        "reels": 1821,
+        "shorts": 27
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7712171403776118034",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DgLIg6Nv7pj/",
+        "shorts": "https://youtube.com/shorts/pKxNODSUVsM"
+      },
+      "likes": 32,
+      "comments": 1,
+      "number": 25,
+      "total": 2434,
+      "best": {
+        "platform": "reels",
+        "plays": 1821
+      }
+    },
+    {
+      "slug": "iowa-lead-azide",
+      "title": "5 tons of explosives, one blast. Why is the Army blowing it up?",
+      "style": "Stick-figure Explainer",
+      "series": null,
+      "poster": "/films/iowa-lead-azide.jpg",
+      "date": "2026-11-24",
+      "plays": {
+        "tiktok": 1286,
+        "reels": 378,
+        "shorts": 120
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7711792552789232914",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DgIgVc-v64P/",
+        "shorts": "https://youtube.com/shorts/jyAQs1MxBmk"
+      },
+      "likes": 22,
+      "comments": 2,
+      "number": 24,
+      "total": 1784,
+      "best": {
+        "platform": "tiktok",
+        "plays": 1286
+      }
+    },
+    {
+      "slug": "jensen-is-back",
+      "title": "Jensen is back!",
+      "style": "Caption News",
+      "series": null,
+      "poster": "/films/jensen-is-back.jpg",
+      "date": "2026-11-23",
+      "plays": {
+        "tiktok": 283,
+        "reels": 151,
+        "shorts": 1000
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7711426031386660103",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DgF9hU_v5i1/",
+        "shorts": "https://youtube.com/shorts/KT2zSX4TXiI"
+      },
+      "likes": 15,
+      "comments": 1,
+      "number": 23,
+      "total": 1434,
+      "best": {
+        "platform": "shorts",
+        "plays": 1000
+      }
+    },
+    {
+      "slug": "hunger-games-120m",
+      "title": "Hunger Games went from $44M to $120M. Why?",
+      "style": "Broadcast News Package",
+      "series": null,
+      "poster": "/films/hunger-games-120m.jpg",
+      "date": "2026-11-22",
+      "plays": {
+        "tiktok": 355,
+        "reels": 121,
+        "shorts": 58
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7711124887741451527",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DgD4QMvvjGe/",
+        "shorts": "https://youtube.com/shorts/kIUViJ7JA-g"
+      },
+      "likes": 0,
+      "comments": 3,
+      "number": 22,
+      "total": 534,
+      "best": {
+        "platform": "tiktok",
+        "plays": 355
+      }
+    },
+    {
+      "slug": "riemann-race",
+      "title": "Riemann Hypothesis proof certified. Did AI just beat a human?",
+      "style": "Rhythm Game Show",
+      "series": null,
+      "poster": "/films/riemann-race.jpg",
+      "date": "2026-11-22",
+      "plays": {
+        "tiktok": 1107,
+        "reels": 147,
+        "shorts": 244
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7711043056799190279",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DgDTbpuvmcX/",
+        "shorts": "https://youtube.com/shorts/l07bjaURYEs"
+      },
+      "likes": 4,
+      "comments": 1,
+      "number": 21,
+      "total": 1498,
+      "best": {
+        "platform": "tiktok",
+        "plays": 1107
+      }
+    },
+    {
+      "slug": "riemann-ai",
+      "title": "Riemann Hypothesis, unsolved for 167 years. Did AI just crack it?",
+      "style": "Chalkboard",
+      "series": null,
+      "poster": "/films/riemann-ai.jpg",
+      "date": "2026-11-21",
+      "plays": {
+        "tiktok": 491,
+        "reels": 132,
+        "shorts": 136
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7710710759222709512",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DgA_3aDvLWO/",
+        "shorts": "https://youtube.com/shorts/Sa9srw2dKro"
+      },
+      "likes": 2,
+      "comments": 1,
+      "number": 20,
+      "total": 759,
+      "best": {
+        "platform": "tiktok",
+        "plays": 491
+      }
+    },
+    {
+      "slug": "fiona-hat",
+      "title": "How did a hat kill Fiona the hippo?",
+      "style": "Mid-century Cartoon",
+      "series": null,
+      "poster": "/films/fiona-hat.jpg",
+      "date": "2026-11-20",
+      "plays": {
+        "tiktok": 6255,
+        "reels": 161,
+        "shorts": 1252
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7710361591232957703",
+        "reels": "https://www.instagram.com/haoli.ai/reel/Df-kyszPAO9/",
+        "shorts": "https://youtube.com/shorts/n8__FvCrUNg"
+      },
+      "likes": 67,
+      "comments": 3,
+      "number": 19,
+      "total": 7668,
+      "best": {
+        "platform": "tiktok",
+        "plays": 6255
+      }
+    },
+    {
+      "slug": "card-leak",
+      "title": "Visa, Mastercard and Chase got leaked. Is your card safe?",
+      "style": "Halftone Dossier",
+      "series": null,
+      "poster": "/films/card-leak.jpg",
+      "date": "2026-11-19",
+      "plays": {
+        "tiktok": 237,
+        "reels": 115,
+        "shorts": 44
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7709985727987125512",
+        "reels": "https://www.instagram.com/haoli.ai/reel/Df7-Fp4PWbw/",
+        "shorts": "https://youtube.com/shorts/-e1e5TjfB54"
+      },
+      "likes": 2,
+      "comments": 1,
+      "number": 18,
+      "total": 396,
+      "best": {
+        "platform": "tiktok",
+        "plays": 237
+      }
+    },
+    {
+      "slug": "gta6-day-one",
+      "title": "GTA 6: $1.8 billion in one day. How?",
+      "style": "Spreadsheet Film",
+      "series": null,
+      "poster": "/films/gta6-day-one.jpg",
+      "date": "2026-11-19",
+      "plays": {
+        "tiktok": 323,
+        "reels": 147,
+        "shorts": 184
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7709985507488451848",
+        "reels": "https://www.instagram.com/haoli.ai/reel/Df796R_PYK_/",
+        "shorts": "https://youtube.com/shorts/H3YlA20J0XY"
+      },
+      "likes": 9,
+      "comments": 1,
+      "number": 17,
+      "total": 654,
+      "best": {
+        "platform": "tiktok",
+        "plays": 323
+      }
+    },
+    {
+      "slug": "gta6-99",
+      "title": "How did GTA 6 get a 99?",
+      "style": "16-bit Pixel RPG",
+      "series": null,
+      "poster": "/films/gta6-99.jpg",
+      "date": "2026-11-18",
+      "plays": {
+        "tiktok": 259,
+        "reels": 144,
+        "shorts": 178
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7709629769825963271",
+        "reels": "https://www.instagram.com/haoli.ai/reel/Df5f1n2v3x4/",
+        "shorts": "https://youtube.com/shorts/gZSaORul9Gw"
+      },
+      "likes": 10,
+      "comments": 1,
+      "number": 16,
+      "total": 581,
+      "best": {
+        "platform": "tiktok",
+        "plays": 259
+      }
+    },
+    {
+      "slug": "anthropic-ipo",
+      "title": "Why is Wall Street fighting over Anthropic?",
+      "style": "Scale Zoom Explainer",
+      "series": null,
+      "poster": "/films/anthropic-ipo.jpg",
+      "date": "2026-11-17",
+      "plays": {
+        "tiktok": 232,
+        "reels": 131,
+        "shorts": 83
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7709245228791663873",
+        "reels": "https://www.instagram.com/haoli.ai/reel/Df21DdVPsNv/",
+        "shorts": "https://youtube.com/shorts/zdr8d17W5Bc"
+      },
+      "likes": 2,
+      "comments": 1,
+      "number": 15,
+      "total": 446,
+      "best": {
+        "platform": "tiktok",
+        "plays": 232
+      }
+    },
+    {
+      "slug": "jensen-comeback",
+      "title": "180,000 signatures. Is Jensen Huang coming back?",
+      "style": "Dark Tech Keynote",
+      "series": null,
+      "poster": "/films/jensen-comeback.jpg",
+      "date": "2026-11-16",
+      "plays": {
+        "tiktok": 247,
+        "reels": 202,
+        "shorts": 1132
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7708882102414134536",
+        "reels": "https://www.instagram.com/haoli.ai/reel/Df0T0b3v3Dz/",
+        "shorts": "https://youtube.com/shorts/8lFzKM1TOAc"
+      },
+      "likes": 24,
+      "comments": 1,
+      "number": 14,
+      "total": 1581,
+      "best": {
+        "platform": "shorts",
+        "plays": 1132
+      }
+    },
+    {
+      "slug": "gta6-why",
+      "title": "Why is everyone obsessed with GTA 6?",
+      "style": null,
+      "series": null,
+      "poster": "/films/gta6-why.jpg",
+      "date": "2026-11-15",
+      "plays": {
+        "tiktok": 338,
+        "reels": 138,
+        "shorts": 67
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7708521847280749831",
+        "reels": "https://www.instagram.com/haoli.ai/reel/Dfxz3OyPmqf/",
+        "shorts": "https://youtube.com/shorts/dnWNASR-7RQ"
+      },
+      "likes": 6,
+      "comments": 1,
+      "number": 13,
+      "total": 543,
+      "best": {
+        "platform": "tiktok",
+        "plays": 338
+      }
+    },
+    {
+      "slug": "faa-ground-stop",
+      "title": "The FAA nationwide ground stop",
+      "style": null,
+      "series": null,
+      "poster": "/films/faa-ground-stop.jpg",
+      "date": "2026-11-14",
+      "plays": {
+        "tiktok": 548,
+        "reels": 121,
+        "shorts": 129
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7708224057736449288",
+        "reels": "https://www.instagram.com/haoli.ai/reel/Dfvvs63veXg/",
+        "shorts": "https://youtube.com/shorts/AnuzSxST4p4"
+      },
+      "likes": 9,
+      "comments": 1,
+      "number": 12,
+      "total": 798,
+      "best": {
+        "platform": "tiktok",
+        "plays": 548
+      }
+    },
+    {
+      "slug": "outlook-outage",
+      "title": "What killed Outlook?",
+      "style": null,
+      "series": null,
+      "poster": "/films/outlook-outage.jpg",
+      "date": "2026-11-13",
+      "plays": {
+        "tiktok": 3387,
+        "reels": 123,
+        "shorts": 867
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7707745840483421458",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DfsbOhKvzUE/",
+        "shorts": "https://youtube.com/shorts/f7dH0xS62sM"
+      },
+      "likes": 50,
+      "comments": 3,
+      "number": 11,
+      "total": 4377,
+      "best": {
+        "platform": "tiktok",
+        "plays": 3387
+      }
+    },
+    {
+      "slug": "jensen-huang-resigns",
+      "title": "Jensen Huang resigns",
+      "style": null,
+      "series": null,
+      "poster": "/films/jensen-huang-resigns.jpg",
+      "date": "2026-11-12",
+      "plays": {
+        "tiktok": 493,
+        "reels": 145,
+        "shorts": 406
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7707477247220927752",
+        "reels": "https://www.instagram.com/haoli.ai/reel/Dfqj-WevO7M/",
+        "shorts": "https://youtube.com/shorts/_m4YMu-TiSY"
+      },
+      "likes": 12,
+      "comments": 4,
+      "number": 10,
+      "total": 1044,
+      "best": {
+        "platform": "tiktok",
+        "plays": 493
+      }
+    },
+    {
+      "slug": null,
+      "title": "Messi scored in his last game for Argentina",
+      "style": null,
+      "series": "90 SECONDS",
+      "poster": null,
+      "date": "2026-10-06",
+      "plays": {
+        "tiktok": 0,
+        "reels": 181,
+        "shorts": 79
+      },
+      "links": {
+        "shorts": "https://youtube.com/shorts/DVj9APHWd3A",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DeLfzBOvsvp/",
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7693777939967642881"
+      },
+      "likes": 1,
+      "comments": 1,
+      "number": 9,
+      "total": 260,
+      "best": {
+        "platform": "reels",
+        "plays": 181
+      }
+    },
+    {
+      "slug": null,
+      "title": "Ronaldo: siuuu",
+      "style": null,
+      "series": "90 SECONDS",
+      "poster": null,
+      "date": "2026-10-06",
+      "plays": {
+        "tiktok": 195,
+        "reels": 0,
+        "shorts": 0
+      },
+      "links": {},
+      "likes": 4,
+      "comments": 0,
+      "number": 8,
+      "total": 195,
+      "best": {
+        "platform": "tiktok",
+        "plays": 195
+      }
+    },
+    {
+      "slug": null,
+      "title": "Messi: the goodbye",
+      "style": null,
+      "series": "90 SECONDS",
+      "poster": null,
+      "date": "2026-10-06",
+      "plays": {
+        "tiktok": 244,
+        "reels": 121,
+        "shorts": 448
+      },
+      "links": {},
+      "likes": 8,
+      "comments": 4,
+      "number": 7,
+      "total": 813,
+      "best": {
+        "platform": "shorts",
+        "plays": 448
+      }
+    },
+    {
+      "slug": null,
+      "title": "Messi: the rings",
+      "style": null,
+      "series": "90 SECONDS",
+      "poster": null,
+      "date": "2026-10-05",
+      "plays": {
+        "tiktok": 54,
+        "reels": 128,
+        "shorts": 449
+      },
+      "links": {},
+      "likes": 2,
+      "comments": 0,
+      "number": 6,
+      "total": 631,
+      "best": {
+        "platform": "shorts",
+        "plays": 449
+      }
+    },
+    {
+      "slug": null,
+      "title": "Messi: the comeback",
+      "style": null,
+      "series": "90 SECONDS",
+      "poster": null,
+      "date": "2026-10-05",
+      "plays": {
+        "tiktok": 108,
+        "reels": 123,
+        "shorts": 104
+      },
+      "links": {},
+      "likes": 3,
+      "comments": 0,
+      "number": 5,
+      "total": 335,
+      "best": {
+        "platform": "reels",
+        "plays": 123
+      }
+    },
+    {
+      "slug": null,
+      "title": "Ronaldo: agua",
+      "style": null,
+      "series": "90 SECONDS",
+      "poster": null,
+      "date": "2026-10-04",
+      "plays": {
+        "tiktok": 212,
+        "reels": 6,
+        "shorts": 609
+      },
+      "links": {},
+      "likes": 2,
+      "comments": 0,
+      "number": 4,
+      "total": 827,
+      "best": {
+        "platform": "shorts",
+        "plays": 609
+      }
+    },
+    {
+      "slug": null,
+      "title": "Ronaldo in 90 seconds",
+      "style": null,
+      "series": "90 SECONDS",
+      "poster": null,
+      "date": "2026-10-02",
+      "plays": {
+        "tiktok": 227,
+        "reels": 124,
+        "shorts": 80
+      },
+      "links": {},
+      "likes": 11,
+      "comments": 0,
+      "number": 3,
+      "total": 431,
+      "best": {
+        "platform": "tiktok",
+        "plays": 227
+      }
+    },
+    {
+      "slug": null,
+      "title": "Messi: the napkin contract",
+      "style": null,
+      "series": "90 SECONDS",
+      "poster": null,
+      "date": "2026-10-02",
+      "plays": {
+        "tiktok": 229,
+        "reels": 137,
+        "shorts": 636
+      },
+      "links": {},
+      "likes": 4,
+      "comments": 0,
+      "number": 2,
+      "total": 1002,
+      "best": {
+        "platform": "shorts",
+        "plays": 636
+      }
+    },
+    {
+      "slug": null,
+      "title": "Messi in 90 seconds",
+      "style": null,
+      "series": "90 SECONDS",
+      "poster": null,
+      "date": "2026-10-01",
+      "plays": {
+        "tiktok": 162,
+        "reels": 152,
+        "shorts": 48
+      },
+      "links": {},
+      "likes": 8,
+      "comments": 2,
+      "number": 1,
+      "total": 362,
+      "best": {
+        "platform": "tiktok",
+        "plays": 162
+      }
+    }
+  ],
+  "warnings": []
+}
