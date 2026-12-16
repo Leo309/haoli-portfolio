@@ -106,13 +106,6 @@ export const lab: LabEntry[] = [
     opensAsk: true,
   },
   {
-    date: "2026-09",
-    title: "haoli.ai Films",
-    description: "Short films made in code, with every play count public",
-    status: "live",
-    href: "/films",
-  },
-  {
     date: "2026-03",
     title: "TikTok → ad video pipeline",
     description: "Trends to storyboard to ad, on n8n",
