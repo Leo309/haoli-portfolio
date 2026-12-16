@@ -1,6 +1,7 @@
 import Sidebar from "@/components/Sidebar";
 import Reveal from "@/components/Reveal";
 import ClientResults from "@/components/sections/ClientResults";
+import Films from "@/components/sections/Films";
 import Products from "@/components/sections/Products";
 import Lab from "@/components/sections/Lab";
 import WhyIBuild from "@/components/sections/WhyIBuild";
@@ -15,6 +16,9 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
+
+// The films module shows live play counts; rebuild at most once an hour to pick up a new read
+export const revalidate = 3600;
 
 export default function Home() {
   // Read at build time: the home page is statically generated
@@ -31,6 +35,9 @@ export default function Home() {
       <main className="flex min-w-0 flex-1 flex-col gap-10 pt-12 pb-10 lg:py-20">
         <Reveal>
           <ClientResults cases={cases} />
+        </Reveal>
+        <Reveal>
+          <Films />
         </Reveal>
         <Reveal>
           <Products />
