@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T23:16:37.314Z",
+  "generatedAt": "2026-12-17T14:28:04.914Z",
   "totals": {
-    "plays": 501341,
-    "films": 42,
-    "posts": 124,
+    "plays": 501522,
+    "films": 43,
+    "posts": 127,
     "byPlatform": {
       "tiktok": 29185,
       "reels": 457451,
-      "shorts": 14705
+      "shorts": 14886
     }
   },
   "films": [
@@ -21,7 +21,7 @@
       "plays": {
         "tiktok": 418,
         "reels": 1690,
-        "shorts": 193
+        "shorts": 374
       },
       "links": {
         "tiktok": "https://www.tiktok.com/@haoli.ai/video/7718900630856682759",
@@ -31,7 +31,7 @@
       "likes": 102,
       "comments": 3,
       "number": 42,
-      "total": 2301,
+      "total": 2482,
       "best": {
         "platform": "reels",
         "plays": 1690
@@ -1072,5 +1072,7 @@
       }
     }
   ],
-  "warnings": []
+  "warnings": [
+    "No film folder mapped for \"圣诞老人为什么穿红色？\""
+  ]
 }
