@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:28:35.499Z",
+  "generatedAt": "2026-12-17T14:29:21.907Z",
   "totals": {
     "plays": 501522,
     "films": 43,
@@ -11,6 +11,32 @@
     }
   },
   "films": [
+    {
+      "slug": "santa-red",
+      "title": "Why does Santa wear red?",
+      "style": "Vintage Engraving Collage",
+      "series": null,
+      "poster": "/films/santa-red.jpg",
+      "date": "2026-12-16",
+      "plays": {
+        "tiktok": 0,
+        "reels": 0,
+        "shorts": 0
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7720044679034621192",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DhBxEJFvsDT/",
+        "shorts": "https://youtube.com/shorts/H8t5-IAqcBw"
+      },
+      "likes": 0,
+      "comments": 0,
+      "number": 43,
+      "total": 0,
+      "best": {
+        "platform": "tiktok",
+        "plays": 0
+      }
+    },
     {
       "slug": "jacky-liang-42-seconds",
       "title": "Jacky Liang: 42 seconds",
@@ -1072,7 +1098,5 @@
       }
     }
   ],
-  "warnings": [
-    "No film folder mapped for \"圣诞老人为什么穿红色？\""
-  ]
+  "warnings": []
 }
