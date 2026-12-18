@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-17T14:29:21.907Z",
+  "generatedAt": "2026-12-18T14:28:27.214Z",
   "totals": {
-    "plays": 501522,
+    "plays": 501750,
     "films": 43,
     "posts": 127,
     "byPlatform": {
-      "tiktok": 29185,
+      "tiktok": 29371,
       "reels": 457451,
-      "shorts": 14886
+      "shorts": 14928
     }
   },
   "films": [
@@ -19,22 +19,22 @@
       "poster": "/films/santa-red.jpg",
       "date": "2026-12-16",
       "plays": {
-        "tiktok": 0,
+        "tiktok": 186,
         "reels": 0,
-        "shorts": 0
+        "shorts": 42
       },
       "links": {
         "tiktok": "https://www.tiktok.com/@haoli.ai/video/7720044679034621192",
         "reels": "https://www.instagram.com/haoli.ai/reel/DhBxEJFvsDT/",
         "shorts": "https://youtube.com/shorts/H8t5-IAqcBw"
       },
-      "likes": 0,
-      "comments": 0,
+      "likes": 3,
+      "comments": 1,
       "number": 43,
-      "total": 0,
+      "total": 228,
       "best": {
         "platform": "tiktok",
-        "plays": 0
+        "plays": 186
       }
     },
     {
