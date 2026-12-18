@@ -16,7 +16,9 @@ export interface Product {
   description: string;
   url: string;
   displayUrl: string;
+  // Shown when there is no icon file, and behind the icon while it loads
   tile: { letter: string; bg: string; fg: string };
+  icon?: string; // path under public/
 }
 
 export interface LabEntry {
@@ -65,6 +67,7 @@ export const products: Product[] = [
     url: "https://geograde.ai",
     displayUrl: "geograde.ai",
     tile: { letter: "G", bg: "#eef7d0", fg: "#5c7a12" },
+    icon: "/products/geograde.svg",
   },
   {
     name: "CrushWatch",
@@ -73,6 +76,7 @@ export const products: Product[] = [
     url: "https://crushwatch.app",
     displayUrl: "crushwatch.app",
     tile: { letter: "C", bg: "#f6e7ea", fg: "#9a3b52" },
+    icon: "/products/crushwatch.svg",
   },
   {
     name: "Paper Rich",
@@ -81,6 +85,7 @@ export const products: Product[] = [
     url: "https://paperrich.app",
     displayUrl: "paperrich.app",
     tile: { letter: "P", bg: "#e6eef8", fg: "#2f5f9e" },
+    icon: "/products/paper-rich.svg",
   },
 ];
 
@@ -99,13 +104,6 @@ export const lab: LabEntry[] = [
     description: "An agent that answers questions about me, with sources",
     status: "live",
     opensAsk: true,
-  },
-  {
-    date: "2026-09",
-    title: "haoli.ai Films",
-    description: "Short films made in code, with every play count public",
-    status: "live",
-    href: "/films",
   },
   {
     date: "2026-03",
