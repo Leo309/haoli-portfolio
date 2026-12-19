@@ -2,7 +2,7 @@
 
 Hao built all of these products through Skynex Digital.
 
-## GeoGrade (live)
+## GeoGrade (live, being rebuilt)
 
 Website: geograde.ai
 
@@ -24,10 +24,10 @@ Website: geograde.ai
 
 **Stack**: Python, FastAPI, FastMCP, Claude Managed Agents, Supabase Postgres, Cloudflare (Pages, R2), Resend, Telegram, Next.js 16.
 
-**Status**: live, as a done-for-you service for Vancouver service businesses.
+**Status**: Hao is rebuilding GeoGrade (as of December 2026). The website geograde.ai stays online during the rebuild.
 
-- The free audit tier of the agent above was built and validated end to end.
-- The agent is offline for now: free checks requested on geograde.ai are answered by hand.
+- "How it works" and "Stack" above describe the version before the rebuild, so some details will change.
+- For what GeoGrade offers right now, check geograde.ai or email hi@haoli.ai.
 
 ## Paper Rich (live)
 
