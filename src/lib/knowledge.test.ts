@@ -10,15 +10,20 @@ describe("loadKnowledgeDocuments", () => {
   });
 
   it("includes every data file in a fixed order", () => {
-    expect(titles.slice(0, 7)).toEqual([
+    expect(titles.slice(0, 6)).toEqual([
       "Profile",
       "Experience",
       "Products",
       "AI agent lab",
       "Skills",
       "Data projects",
-      "Education",
     ]);
+  });
+
+  // Hao asked for his degrees to be left out of what AskHao can tell visitors
+  it("leaves out education", () => {
+    expect(titles).not.toContain("Education");
+    for (const doc of docs) expect(doc.text).not.toMatch(/Bachelor of|Master of|Zhejiang/);
   });
 
   it("adds case studies and lab posts with a prefix", () => {
