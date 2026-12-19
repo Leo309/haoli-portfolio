@@ -24,10 +24,7 @@ Website: geograde.ai
 
 **Stack**: Python, FastAPI, FastMCP, Claude Managed Agents, Supabase Postgres, Cloudflare (Pages, R2), Resend, Telegram, Next.js 16.
 
-**Status**: Hao is rebuilding GeoGrade (as of December 2026). The website geograde.ai stays online during the rebuild.
-
-- "How it works" and "Stack" above describe the version before the rebuild, so some details will change.
-- For what GeoGrade offers right now, check geograde.ai or email hi@haoli.ai.
+**Status**: GeoGrade is live at geograde.ai, and Hao is rebuilding it as of December 2026. The architecture and stack described here belong to the earlier version and are changing with the rebuild. For what GeoGrade offers today, see geograde.ai or email hi@haoli.ai.
 
 ## Paper Rich (live)
 

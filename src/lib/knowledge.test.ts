@@ -23,7 +23,8 @@ describe("loadKnowledgeDocuments", () => {
   // Hao asked for his degrees to be left out of what AskHao can tell visitors
   it("leaves out education", () => {
     expect(titles).not.toContain("Education");
-    for (const doc of docs) expect(doc.text).not.toMatch(/Bachelor of|Master of|Zhejiang/);
+    // Student roles are left out too: a co-op term or a teaching assistantship gives the school away
+    for (const doc of docs) expect(doc.text).not.toMatch(/Bachelor of|Master of|Zhejiang|co-op|Teaching Assistant/i);
   });
 
   it("adds case studies and lab posts with a prefix", () => {
