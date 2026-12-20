@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T14:28:27.214Z",
+  "generatedAt": "2026-12-20T18:12:00.408Z",
   "totals": {
-    "plays": 501750,
-    "films": 43,
-    "posts": 127,
+    "plays": 505889,
+    "films": 45,
+    "posts": 133,
     "byPlatform": {
-      "tiktok": 29371,
-      "reels": 457451,
-      "shorts": 14928
+      "tiktok": 31489,
+      "reels": 459470,
+      "shorts": 14930
     }
   },
   "films": [
@@ -20,21 +20,21 @@
       "date": "2026-12-16",
       "plays": {
         "tiktok": 186,
-        "reels": 0,
-        "shorts": 42
+        "reels": 650,
+        "shorts": 44
       },
       "links": {
         "tiktok": "https://www.tiktok.com/@haoli.ai/video/7720044679034621192",
         "reels": "https://www.instagram.com/haoli.ai/reel/DhBxEJFvsDT/",
         "shorts": "https://youtube.com/shorts/H8t5-IAqcBw"
       },
-      "likes": 3,
+      "likes": 8,
       "comments": 1,
       "number": 43,
-      "total": 228,
+      "total": 880,
       "best": {
-        "platform": "tiktok",
-        "plays": 186
+        "platform": "reels",
+        "plays": 650
       }
     },
     {
@@ -1098,5 +1098,8 @@
       }
     }
   ],
-  "warnings": []
+  "warnings": [
+    "No film folder mapped for \"苹果为什么欠你 $95？\"",
+    "No film folder mapped for \"Nutribullet 为什么会烫伤人？\""
+  ]
 }
