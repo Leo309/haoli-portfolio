@@ -12,7 +12,7 @@ export interface KnowledgeDocument {
 }
 
 // Fixed order: who Hao is first, then the evidence. Order matters for the cache prefix too.
-const DATA_FILES = ["profile", "experience", "products", "lab", "skills", "data-projects"];
+const DATA_FILES = ["profile", "experience", "products", "lab", "skills", "data-projects", "education"];
 
 // A public bot shouldn't hand out a phone number, even if one slips into the data later
 export function redactPhoneNumbers(text: string): string {

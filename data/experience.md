@@ -40,7 +40,7 @@ Hao analyzed TikTok and Shopify performance data to find the content formats tha
 
 ## University of Victoria: SQL / Data Visualization Developer (January 2024 – December 2024)
 
-Hao worked on a full-time contract and led the department's data initiatives.
+Hao started in a co-op role and was promoted to a full-time contract to lead data initiatives.
 
 - **Tableau to Power BI migration**: he migrated more than 20 Tableau dashboards to Power BI when the Tableau license ended, rebuilding the SQL logic in Microsoft Fabric. This removed Tableau licensing costs.
 - **Database refactor**: as primary implementer, he redesigned the schema and moved the data layer into Microsoft Fabric. Queries ran 40% faster, timeouts stopped and daily refreshes became reliable.
@@ -50,3 +50,7 @@ Hao worked on a full-time contract and led the department's data initiatives.
 - **Governance**: he configured row-level security through Azure AD / Entra ID groups so each team sees only its own data.
 - **Delivery**: he gathered requirements as user stories with acceptance criteria and agreed metric definitions up front, so there were no post-delivery metric disputes.
 - **Backend**: he maintained and extended FastAPI services in the department's data infrastructure.
+
+## University of Victoria: Teaching Assistant (May 2023 – August 2023)
+
+Hao supported training, enablement and knowledge-sharing for students.
