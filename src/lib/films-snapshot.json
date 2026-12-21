@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T19:36:21.462Z",
+  "generatedAt": "2026-12-21T19:36:43.917Z",
   "totals": {
     "plays": 507748,
     "films": 46,
@@ -11,6 +11,32 @@
     }
   },
   "films": [
+    {
+      "slug": "christmas-storm",
+      "title": "The Christmas storm hits 35 states. Which day is the worst to travel?",
+      "style": "3D Map Explainer",
+      "series": null,
+      "poster": "/films/christmas-storm.jpg",
+      "date": "2026-12-20",
+      "plays": {
+        "tiktok": 205,
+        "reels": 1652,
+        "shorts": 2
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7721499585109134613",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DhL3IoiP34_/",
+        "shorts": "https://youtube.com/shorts/5KyoHM84TJE"
+      },
+      "likes": 11,
+      "comments": 1,
+      "number": 46,
+      "total": 1859,
+      "best": {
+        "platform": "reels",
+        "plays": 1652
+      }
+    },
     {
       "slug": "nutribullet-recall",
       "title": "Why can a Nutribullet burn you?",
@@ -1150,7 +1176,5 @@
       }
     }
   ],
-  "warnings": [
-    "No film folder mapped for \"圣诞风暴横扫 35 州，哪天出行最糟？\""
-  ]
+  "warnings": []
 }
