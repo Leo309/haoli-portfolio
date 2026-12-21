@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-20T18:12:38.057Z",
+  "generatedAt": "2026-12-21T19:36:04.869Z",
   "totals": {
-    "plays": 505889,
-    "films": 45,
-    "posts": 133,
+    "plays": 507748,
+    "films": 46,
+    "posts": 136,
     "byPlatform": {
-      "tiktok": 31489,
-      "reels": 459470,
-      "shorts": 14930
+      "tiktok": 31694,
+      "reels": 461122,
+      "shorts": 14932
     }
   },
   "films": [
@@ -1150,5 +1150,7 @@
       }
     }
   ],
-  "warnings": []
+  "warnings": [
+    "No film folder mapped for \"圣诞风暴横扫 35 州，哪天出行最糟？\""
+  ]
 }
