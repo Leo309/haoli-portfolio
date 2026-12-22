@@ -8,6 +8,8 @@ I rewire businesses for AI. Electricity changed everything that was plugged into
 
 Hao Li is an AI engineer based in Vancouver, BC, Canada.
 
+He builds AI systems and keeps them running. He runs haoli.ai Films, a video channel driven by scheduled agents that has passed 500,000 plays, and he built AskHao, the agent on this site, which answers a question for a fraction of a cent.
+
 By day he is the Data Analysis and Research Officer for the Reaching Home program at Vancity Community Foundation. He also founded and runs Skynex Digital, his one-person company, where he builds AI products and delivers AI, automation and data work for clients.
 
 ## What Hao does
