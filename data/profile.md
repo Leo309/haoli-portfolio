@@ -50,6 +50,8 @@ He is authorized to work in Canada and does not require visa sponsorship.
 - Email: hi@haoli.ai (projects, roles and everything else)
 - LinkedIn: linkedin.com/in/haoli-leo
 - GitHub: github.com/Leo309
+- X: x.com/haoliai
+- haoli.ai films: tiktok.com/@haoli.ai, instagram.com/haoli.ai, youtube.com/@haoliai
 - Website: haoli.ai
 
 ## Languages

@@ -50,6 +50,11 @@ const LINKEDIN_URL = "https://www.linkedin.com/in/haoli-leo/";
 export const links = {
   linkedin: LINKEDIN_URL,
   github: "https://github.com/Leo309",
+  x: "https://x.com/haoliai",
+  // The haoli.ai film channels
+  tiktok: "https://www.tiktok.com/@haoli.ai",
+  instagram: "https://www.instagram.com/haoli.ai/",
+  youtube: "https://www.youtube.com/@haoliai",
   // Forwarded to Hao's inbox by Cloudflare Email Routing
   email: "hi@haoli.ai",
   skynex: "https://www.skynexdigital.com",

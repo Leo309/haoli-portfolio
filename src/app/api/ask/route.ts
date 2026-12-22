@@ -35,7 +35,7 @@ const tools: Anthropic.Tool[] = [
   {
     name: "get_contact_info",
     description:
-      "Returns how to reach Hao Li: email, LinkedIn, GitHub, website, and how to start a project. Use when a visitor asks how to contact or work with Hao.",
+      "Returns how to reach Hao Li: email, LinkedIn, GitHub, X, website, and how to start a project. Use when a visitor asks how to contact or work with Hao.",
     input_schema: { type: "object", properties: {} },
   },
 ];
@@ -46,6 +46,7 @@ function getContactInfo(): string {
     email: links.email,
     linkedin: links.linkedin,
     github: links.github,
+    x: links.x,
     website: "https://haoli.ai",
     workWithMe: "Email hi@haoli.ai, or use the Work with me button on haoli.ai",
   });

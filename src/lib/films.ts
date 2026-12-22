@@ -4,6 +4,7 @@
 // into a JSON snapshot once a day. Words are manual: the bets below are judgment
 // calls with Hao's name on them, so they are edited here and reviewed like any copy.
 import bundledSnapshot from "./films-snapshot.json";
+import { links } from "@/lib/site";
 
 export type Platform = "tiktok" | "reels" | "shorts";
 
@@ -28,9 +29,9 @@ export interface FilmStats {
 }
 
 export const PLATFORMS: { id: Platform; name: string; handle: string; url: string }[] = [
-  { id: "reels", name: "Instagram Reels", handle: "@haoli.ai", url: "https://www.instagram.com/haoli.ai/" },
-  { id: "tiktok", name: "TikTok", handle: "@haoli.ai", url: "https://www.tiktok.com/@haoli.ai" },
-  { id: "shorts", name: "YouTube Shorts", handle: "@haoliai", url: "https://www.youtube.com/@haoliai" },
+  { id: "reels", name: "Instagram Reels", handle: "@haoli.ai", url: links.instagram },
+  { id: "tiktok", name: "TikTok", handle: "@haoli.ai", url: links.tiktok },
+  { id: "shorts", name: "YouTube Shorts", handle: "@haoliai", url: links.youtube },
 ];
 
 // Posters on the home-page card, picked by hand: the home page is a business card, so
