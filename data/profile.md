@@ -20,7 +20,7 @@ Hao's work falls into three kinds:
    - A data platform strategy and roadmap for a knitwear manufacturer with over $100M in revenue, adopted by leadership.
    - A custom CRM that replaced spreadsheets and saved each client more than 10 hours a month.
 
-His foundation is analytics engineering: SQL, data modeling, pipelines and BI. That background is what makes the AI work practical, because an agent is only as useful as the data it can reach.
+He also does the data work an agent depends on, such as SQL, data modeling and pipelines, because an agent is only as useful as the data it can reach.
 
 ## Why Hao builds
 
