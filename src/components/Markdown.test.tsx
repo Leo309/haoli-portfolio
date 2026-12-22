@@ -7,7 +7,7 @@ afterEach(cleanup);
 
 describe("Markdown", () => {
   it("opens external links in a new tab so the visitor keeps their place", () => {
-    render(<Markdown>{"See [LinkedIn](https://www.linkedin.com/in/haoli-van/)."}</Markdown>);
+    render(<Markdown>{"See [LinkedIn](https://www.linkedin.com/in/haoli-leo/)."}</Markdown>);
     const link = screen.getByRole("link", { name: "LinkedIn" });
     expect(link.getAttribute("target")).toBe("_blank");
     expect(link.getAttribute("rel")).toContain("noopener");

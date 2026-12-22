@@ -33,7 +33,7 @@ describe("structured data", () => {
     expect(data["@type"]).toBe("Person");
     expect(data.name).toBe("Hao Li");
     expect(data.url).toBe("https://haoli.ai/");
-    expect(data.sameAs).toContain("https://www.linkedin.com/in/haoli-van/");
+    expect(data.sameAs).toContain("https://www.linkedin.com/in/haoli-leo/");
     expect(data.sameAs).toContain("https://github.com/Leo309");
   });
 });

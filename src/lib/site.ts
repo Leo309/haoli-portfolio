@@ -45,7 +45,7 @@ export const profile = {
   availability: "Open to projects & AI roles",
 };
 
-const LINKEDIN_URL = "https://www.linkedin.com/in/haoli-van/";
+const LINKEDIN_URL = "https://www.linkedin.com/in/haoli-leo/";
 
 export const links = {
   linkedin: LINKEDIN_URL,
