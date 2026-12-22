@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-21T19:36:43.917Z",
+  "generatedAt": "2026-12-22T14:28:21.574Z",
   "totals": {
-    "plays": 507748,
-    "films": 46,
-    "posts": 136,
+    "plays": 508041,
+    "films": 47,
+    "posts": 139,
     "byPlatform": {
-      "tiktok": 31694,
-      "reels": 461122,
-      "shorts": 14932
+      "tiktok": 31838,
+      "reels": 461268,
+      "shorts": 14935
     }
   },
   "films": [
@@ -1176,5 +1176,7 @@
       }
     }
   ],
-  "warnings": []
+  "warnings": [
+    "No film folder mapped for \"SpaceX 股票进了孩子的 Trump Account，你家孩子拿到了吗？\""
+  ]
 }
