@@ -6,7 +6,7 @@ I rewire businesses for AI. Electricity changed everything that was plugged into
 
 ## Who Hao is
 
-Hao Li is an AI automation builder and data professional based in Greater Vancouver (Coquitlam), BC, Canada.
+Hao Li is an AI engineer based in Vancouver, BC, Canada.
 
 By day he is the Data Analysis and Research Officer for the Reaching Home program at Vancity Community Foundation. He also founded and runs Skynex Digital, his one-person company, where he builds AI products and delivers AI, automation and data work for clients.
 
