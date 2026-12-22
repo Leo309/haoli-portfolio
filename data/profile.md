@@ -2,7 +2,7 @@
 
 ## In one line
 
-I put AI to work. I build AI tools and automations that save businesses time and money.
+I rewire businesses for AI. Electricity changed everything that was plugged into it. AI is doing that again. I build the tools and automations that get your business switched over.
 
 ## Who Hao is
 
