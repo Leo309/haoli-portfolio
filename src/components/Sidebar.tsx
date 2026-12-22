@@ -2,12 +2,17 @@ import Image from "next/image";
 import { OpenPanelButton } from "./PanelProvider";
 import TrackedLink from "./TrackedLink";
 import { links, profile } from "@/lib/site";
-import { GitHubIcon, LinkedInIcon, MailIcon } from "./Icons";
+import { GitHubIcon, InstagramIcon, LinkedInIcon, MailIcon, TikTokIcon, XIcon, YouTubeIcon } from "./Icons";
 
+// People first (Hao himself), then the film channels
 const SOCIALS = [
   { label: "LinkedIn", href: links.linkedin, Icon: LinkedInIcon, external: true },
+  { label: "X", href: links.x, Icon: XIcon, external: true },
   { label: "GitHub", href: links.github, Icon: GitHubIcon, external: true },
   { label: "Email", href: `mailto:${links.email}`, Icon: MailIcon, external: false },
+  { label: "TikTok", href: links.tiktok, Icon: TikTokIcon, external: true },
+  { label: "Instagram", href: links.instagram, Icon: InstagramIcon, external: true },
+  { label: "YouTube", href: links.youtube, Icon: YouTubeIcon, external: true },
 ];
 
 // Identity + actions. Sticky beside the content on desktop; a normal top block on phones.
@@ -64,7 +69,7 @@ export default function Sidebar() {
         <span aria-hidden className="ml-auto rounded-[5px] border border-line px-1.5 font-mono text-[11px]">↵</span>
       </OpenPanelButton>
 
-      <ul className="mt-5 flex gap-1.5">
+      <ul className="mt-5 flex flex-wrap gap-1">
         {SOCIALS.map(({ label, href, Icon, external }) => (
           <li key={label}>
             <a

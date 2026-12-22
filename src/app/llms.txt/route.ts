@@ -31,6 +31,10 @@ export async function GET() {
     `- Email: ${links.email}`,
     `- LinkedIn: ${links.linkedin}`,
     `- GitHub: ${links.github}`,
+    `- X: ${links.x}`,
+    `- TikTok (haoli.ai films): ${links.tiktok}`,
+    `- Instagram (haoli.ai films): ${links.instagram}`,
+    `- YouTube (haoli.ai films): ${links.youtube}`,
     "",
   ];
   return new Response(lines.join("\n"), {
