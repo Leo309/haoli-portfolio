@@ -94,6 +94,13 @@ export const products: Product[] = [
 // Newest first
 export const lab: LabEntry[] = [
   {
+    date: "2026-12",
+    title: "I ran 73 answers that two AI models both called correct",
+    description: "24 broke something that worked before, 12 by the fairer count",
+    status: "live",
+    href: "/lab/two-ai-judges-agreed",
+  },
+  {
     date: LAUNCH_MONTH,
     title: "Why I removed RAG from my own agent",
     description: "When long context beats retrieval",

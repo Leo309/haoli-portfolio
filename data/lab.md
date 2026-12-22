@@ -2,6 +2,12 @@
 
 These are Hao's experiments with AI, newest first. Dates are year and month.
 
+## Running 73 answers that two AI models both called correct (2026-12)
+
+Write-up: haoli.ai/lab/two-ai-judges-agreed
+
+This is the record of one test, not a new discovery. Hao had two AI models separately judge coding-benchmark answers (SWE-bench Multilingual and a sample of SWE-bench Verified) that the benchmark's tests had rejected, and kept the answers both models called correct. One such answer was then run for each of 73 tasks. By the strictest count 24 broke something that worked before; in 12 of those the official reference answer breaks the same thing, so by the fairer count it is 12. In the other 49 no problem was found, which is not proof that there is none. That agreeing AI judges can be wrong together is already established by others. Every judgment in the project came from an AI model or from running code; no person reviewed the patches. For details and limits, point people to the write-up.
+
 ## AskHao: an agent that answers questions about Hao (v1 2026-03, v2 2026-10)
 
 AskHao is the agent on haoli.ai.
