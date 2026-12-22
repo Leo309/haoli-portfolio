@@ -27,6 +27,11 @@ describe("loadKnowledgeDocuments", () => {
     for (const doc of docs) expect(doc.text).not.toMatch(/Bachelor of|Master of|Zhejiang|co-op|Teaching Assistant/i);
   });
 
+  // The home page says "Vancouver, BC"; a public bot shouldn't be more exact than that
+  it("names no suburb", () => {
+    for (const doc of docs) expect(doc.text).not.toMatch(/Coquitlam/i);
+  });
+
   it("adds case studies and lab posts with a prefix", () => {
     expect(titles).toContain("Case: Cold email that gets replies");
     expect(titles).toContain("Lab: Why I removed RAG from my own agent");
