@@ -40,7 +40,8 @@ export const LAUNCH_MONTH = "2026-10";
 export const profile = {
   name: "Hao Li",
   location: "Vancouver, BC",
-  headline: "I rewire businesses for AI.",
+  // No full stop: Hao wants the headline to read as a mark, not a sentence
+  headline: "I rewire businesses for AI",
   subline:
     "Electricity changed everything that was plugged into it. AI is doing that again. I build the tools and automations that get your business switched over.",
   availability: "Open to projects & AI roles",
