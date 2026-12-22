@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:28:36.101Z",
+  "generatedAt": "2026-12-22T14:28:53.286Z",
   "totals": {
     "plays": 508041,
     "films": 47,
@@ -11,6 +11,32 @@
     }
   },
   "films": [
+    {
+      "slug": "spacex-trump-accounts",
+      "title": "Did your kid get free SpaceX stock?",
+      "style": "Stick-figure Explainer",
+      "series": null,
+      "poster": "/films/spacex-trump-accounts.jpg",
+      "date": "2026-12-21",
+      "plays": {
+        "tiktok": 144,
+        "reels": 146,
+        "shorts": 3
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7721885533990849800",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DhOie9lv3wI/",
+        "shorts": "https://youtube.com/shorts/i6sr6Evx2aQ"
+      },
+      "likes": 4,
+      "comments": 1,
+      "number": 47,
+      "total": 293,
+      "best": {
+        "platform": "reels",
+        "plays": 146
+      }
+    },
     {
       "slug": "christmas-storm",
       "title": "The Christmas storm hits 35 states. Which day is the worst to travel?",
@@ -1176,7 +1202,5 @@
       }
     }
   ],
-  "warnings": [
-    "No film folder mapped for \"SpaceX 股票进了孩子的 Trump Account，你家孩子拿到了吗？\""
-  ]
+  "warnings": []
 }
