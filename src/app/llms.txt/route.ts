@@ -14,7 +14,7 @@ export async function GET() {
     "",
     // Third person throughout: profile.subline is written as "I ...", which reads
     // wrong after a sentence about Hao, so it isn't reused here.
-    `> ${profile.name} is an AI engineer in ${profile.location}, Canada. He builds AI tools and automations that save businesses time and money.`,
+    `> ${profile.name} is an AI engineer in ${profile.location}, Canada. He rewires businesses for AI: he builds the tools and automations that move a company's everyday work onto it.`,
     "",
     `He runs Skynex Digital (https://skynexdigital.com/). Availability: ${profile.availability}.`,
     "",
