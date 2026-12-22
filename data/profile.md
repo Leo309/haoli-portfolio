@@ -48,7 +48,7 @@ He is authorized to work in Canada and does not require visa sponsorship.
 ## How to reach Hao
 
 - Email: hi@haoli.ai (projects, roles and everything else)
-- LinkedIn: linkedin.com/in/haoli-van
+- LinkedIn: linkedin.com/in/haoli-leo
 - GitHub: github.com/Leo309
 - Website: haoli.ai
 
