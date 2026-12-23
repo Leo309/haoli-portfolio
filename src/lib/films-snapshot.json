@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-22T14:28:53.286Z",
+  "generatedAt": "2026-12-23T14:30:14.131Z",
   "totals": {
-    "plays": 508041,
-    "films": 47,
-    "posts": 139,
+    "plays": 508943,
+    "films": 73,
+    "posts": 217,
     "byPlatform": {
-      "tiktok": 31838,
+      "tiktok": 32589,
       "reels": 461268,
-      "shorts": 14935
+      "shorts": 15086
     }
   },
   "films": [
@@ -1202,5 +1202,32 @@
       }
     }
   ],
-  "warnings": []
+  "warnings": [
+    "No film folder mapped for \"Xbox Live 宕机，为什么买断的游戏也打不开？\"",
+    "No film folder mapped for \"加油站老板为一块路牌和人枪战\"",
+    "No film folder mapped for \"Nintendo 为什么把游戏卡做得很难吃？\"",
+    "No film folder mapped for \"Pringles 为什么在法庭上说自己不是薯片？\"",
+    "No film folder mapped for \"Costco 热狗为什么还是 $1.50？\"",
+    "No film folder mapped for \"WD-40 为什么从不申请专利？\"",
+    "No film folder mapped for \"Sriracha 为什么味道变了？\"",
+    "No film folder mapped for \"Toblerone 为什么没了那座山？\"",
+    "No film folder mapped for \"Kit Kat 里面为什么是碎 Kit Kat？\"",
+    "No film folder mapped for \"Heinz 从没有过 57 种，为什么写 57？\"",
+    "No film folder mapped for \"iPhone 广告为什么都是 9:41？\"",
+    "No film folder mapped for \"笔帽上为什么有个洞？\"",
+    "No film folder mapped for \"Tic Tac 几乎全是糖，为什么写 0 糖？\"",
+    "No film folder mapped for \"3 个一开始是别的东西的产品\"",
+    "No film folder mapped for \"嫌海盗赎金开得太低的年轻人\"",
+    "No film folder mapped for \"吵翻后把小镇分成两半的兄弟\"",
+    "No film folder mapped for \"受伤的药剂师和他的糖浆\"",
+    "No film folder mapped for \"曾经比法国德国还富的国家\"",
+    "No film folder mapped for \"第一个案子就僵住、逃出法庭的律师\"",
+    "No film folder mapped for \"作坊烧了三次的木匠\"",
+    "No film folder mapped for \"从战俘营逃出来的 25 岁记者\"",
+    "No film folder mapped for \"把首都搬到自己殖民地的国家\"",
+    "No film folder mapped for \"零件被 Toyota 退货的修理工\"",
+    "No film folder mapped for \"修好一台学校风琴、做出一个帝国的人\"",
+    "No film folder mapped for \"胸口中枪还讲了 80 分钟的人\"",
+    "No film folder mapped for \"被 Ferrari 羞辱的拖拉机厂老板\""
+  ]
 }
