@@ -21,13 +21,19 @@ export default function Products() {
             rel="noopener noreferrer"
             className="group flex items-center gap-3 rounded-2xl border border-line bg-card p-3.5 transition duration-200 hover:-translate-y-0.5 hover:shadow-[0_10px_24px_-14px_rgb(38_37_31/0.2)] motion-reduce:transition-none motion-reduce:hover:translate-y-0"
           >
-            <span
-              aria-hidden
-              className="flex size-10 shrink-0 items-center justify-center rounded-[11px] text-[15px] font-extrabold"
-              style={{ backgroundColor: p.tile.bg, color: p.tile.fg }}
-            >
-              {p.tile.letter}
-            </span>
+            {p.icon ? (
+              // Icons are small local SVGs with their own rounded tile, so no optimizer is needed
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={p.icon} alt="" width={40} height={40} className="size-10 shrink-0 rounded-[11px]" />
+            ) : (
+              <span
+                aria-hidden
+                className="flex size-10 shrink-0 items-center justify-center rounded-[11px] text-[15px] font-extrabold"
+                style={{ backgroundColor: p.tile.bg, color: p.tile.fg }}
+              >
+                {p.tile.letter}
+              </span>
+            )}
             <span className="min-w-0 flex-1">
               <span className="flex flex-wrap items-center gap-x-2 font-semibold">
                 {p.name} <StatusLabel status={p.status} />
