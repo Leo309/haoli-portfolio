@@ -135,6 +135,8 @@ I did not start with this question. I started by looking for unfair tests in a b
 
 The per-answer evidence for the 73 runs (what each answer was expected to keep doing, the check scripts and their output) is in [the audit repository](https://github.com/Leo309/swebench-pro-v2-audit/tree/main/swebench-multilingual/astra_blind). Nine output files over 1 MB each are left out and listed there.
 
+I reported five tasks from the earlier audit to the SWE-bench maintainers in [issue #755](https://github.com/SWE-bench/SWE-bench/issues/755). No reply yet as of December 22, 2026.
+
 ### A side result: checking one published audit
 
 [Auto Benchmark Audit](https://arxiv.org/abs/2605.26079) (ABA) is a published AI audit that covers SWE-bench Multilingual. I compared its flags with my tested list of unfairly graded tasks, 29 to 32 tasks depending on how three untested ones are counted.
