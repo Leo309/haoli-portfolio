@@ -10,15 +10,26 @@ describe("loadKnowledgeDocuments", () => {
   });
 
   it("includes every data file in a fixed order", () => {
-    expect(titles.slice(0, 7)).toEqual([
+    expect(titles.slice(0, 6)).toEqual([
       "Profile",
       "Experience",
       "Products",
       "AI agent lab",
       "Skills",
       "Data projects",
-      "Education",
     ]);
+  });
+
+  // Hao's call (2026-12-22): degrees say nothing about what he can build, so AskHao gets none.
+  // Student roles go too, since a co-op term or a teaching assistantship points back to the school.
+  it("leaves out education", () => {
+    expect(titles).not.toContain("Education");
+    for (const doc of docs) expect(doc.text).not.toMatch(/Bachelor of|Master of|Zhejiang|co-op|Teaching Assistant/i);
+  });
+
+  // The home page says "Vancouver, BC"; a public bot shouldn't be more exact than that
+  it("names no suburb", () => {
+    for (const doc of docs) expect(doc.text).not.toMatch(/Coquitlam/i);
   });
 
   it("adds case studies and lab posts with a prefix", () => {

@@ -8,6 +8,7 @@ describe("sitemap", () => {
       "https://haoli.ai/work/manufacturer-data-strategy",
       "https://haoli.ai/work/dtc-cold-email",
       "https://haoli.ai/work/influencer-crm",
+      "https://haoli.ai/lab/two-ai-judges-agreed",
       "https://haoli.ai/lab/why-i-removed-rag",
       "https://haoli.ai/films",
       "https://haoli.ai/privacy",

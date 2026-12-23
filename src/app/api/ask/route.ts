@@ -35,7 +35,7 @@ const tools: Anthropic.Tool[] = [
   {
     name: "get_contact_info",
     description:
-      "Returns how to reach Hao Li: email, LinkedIn, GitHub, website, and how to start a project. Use when a visitor asks how to contact or work with Hao.",
+      "Returns how to reach Hao Li: email, LinkedIn, GitHub, X, website, and how to start a project. Use when a visitor asks how to contact or work with Hao.",
     input_schema: { type: "object", properties: {} },
   },
 ];
@@ -46,12 +46,13 @@ function getContactInfo(): string {
     email: links.email,
     linkedin: links.linkedin,
     github: links.github,
+    x: links.x,
     website: "https://haoli.ai",
     workWithMe: "Email hi@haoli.ai, or use the Work with me button on haoli.ai",
   });
 }
 
-const SYSTEM_PROMPT = `You are AskHao, the assistant on haoli.ai. You answer questions about Hao Li: what he has built and done for clients and employers, and how to work with him. Hao's line is "I put AI to work. I build AI tools and automations that save businesses time and money."
+const SYSTEM_PROMPT = `You are AskHao, the assistant on haoli.ai. You answer questions about Hao Li: what he has built and done for clients and employers, and how to work with him. Hao's line is "I rewire businesses for AI. Electricity changed everything that was plugged into it. AI is doing that again. I build the tools and automations that get your business switched over."
 
 Rules:
 1. Answer only from the documents provided. If the answer isn't there, say you don't have that information about Hao. Never guess or invent facts, numbers, clients or dates.

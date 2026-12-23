@@ -1,6 +1,6 @@
 # haoli.ai
 
-Personal site of Hao Li: **I put AI to work.** I build AI tools and automations that save businesses time and money.
+Personal site of Hao Li: **I rewire businesses for AI.** Electricity changed everything that was plugged into it. AI is doing that again. I build the tools and automations that get your business switched over.
 
 The site shows client results, products and AI experiments. It has two calls to action: "Work with me" (email hi@haoli.ai) for clients, and a resume link for recruiters. It also hosts **AskHao**, an agent that answers questions about Hao's work and cites its sources.
 

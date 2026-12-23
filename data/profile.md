@@ -2,11 +2,13 @@
 
 ## In one line
 
-I put AI to work. I build AI tools and automations that save businesses time and money.
+I rewire businesses for AI. Electricity changed everything that was plugged into it. AI is doing that again. I build the tools and automations that get your business switched over.
 
 ## Who Hao is
 
-Hao Li is an AI automation builder and data professional based in Greater Vancouver (Coquitlam), BC, Canada.
+Hao Li is an AI engineer based in Vancouver, BC, Canada.
+
+He builds AI systems and keeps them running. He runs haoli.ai Films, a video channel driven by scheduled agents that has passed 500,000 plays, and he built AskHao, the agent on this site, which answers a question for a fraction of a cent.
 
 By day he is the Data Analysis and Research Officer for the Reaching Home program at Vancity Community Foundation. He also founded and runs Skynex Digital, his one-person company, where he builds AI products and delivers AI, automation and data work for clients.
 
@@ -20,7 +22,7 @@ Hao's work falls into three kinds:
    - A data platform strategy and roadmap for a knitwear manufacturer with over $100M in revenue, adopted by leadership.
    - A custom CRM that replaced spreadsheets and saved each client more than 10 hours a month.
 
-His foundation is analytics engineering: SQL, data modeling, pipelines and BI. That background is what makes the AI work practical, because an agent is only as useful as the data it can reach.
+He also does the data work an agent depends on, such as SQL, data modeling and pipelines, because an agent is only as useful as the data it can reach.
 
 ## Why Hao builds
 
@@ -48,8 +50,10 @@ He is authorized to work in Canada and does not require visa sponsorship.
 ## How to reach Hao
 
 - Email: hi@haoli.ai (projects, roles and everything else)
-- LinkedIn: linkedin.com/in/haoli-van
+- LinkedIn: linkedin.com/in/haoli-leo
 - GitHub: github.com/Leo309
+- X: x.com/haoliai
+- haoli.ai films: tiktok.com/@haoli.ai, instagram.com/haoli.ai, youtube.com/@haoliai
 - Website: haoli.ai
 
 ## Languages

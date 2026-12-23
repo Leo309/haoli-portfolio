@@ -42,16 +42,23 @@ export const LAUNCH_MONTH = "2026-10";
 export const profile = {
   name: "Hao Li",
   location: "Vancouver, BC",
-  headline: "I put AI to work.",
-  subline: "I build AI tools and automations that save businesses time and money.",
+  // No full stop: Hao wants the headline to read as a mark, not a sentence
+  headline: "I rewire businesses for AI",
+  subline:
+    "Electricity changed everything that was plugged into it. AI is doing that again. I build the tools and automations that get your business switched over.",
   availability: "Open to projects & AI roles",
 };
 
-const LINKEDIN_URL = "https://www.linkedin.com/in/haoli-van/";
+const LINKEDIN_URL = "https://www.linkedin.com/in/haoli-leo/";
 
 export const links = {
   linkedin: LINKEDIN_URL,
   github: "https://github.com/Leo309",
+  x: "https://x.com/haoliai",
+  // The haoli.ai film channels
+  tiktok: "https://www.tiktok.com/@haoli.ai",
+  instagram: "https://www.instagram.com/haoli.ai/",
+  youtube: "https://www.youtube.com/@haoliai",
   // Forwarded to Hao's inbox by Cloudflare Email Routing
   email: "hi@haoli.ai",
   skynex: "https://www.skynexdigital.com",
@@ -91,6 +98,13 @@ export const products: Product[] = [
 
 // Newest first
 export const lab: LabEntry[] = [
+  {
+    date: "2026-12",
+    title: "I ran 73 answers that two AI models both called correct",
+    description: "24 broke something that worked before, 12 by the fairer count",
+    status: "live",
+    href: "/lab/two-ai-judges-agreed",
+  },
   {
     date: LAUNCH_MONTH,
     title: "Why I removed RAG from my own agent",

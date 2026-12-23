@@ -1,16 +1,146 @@
 {
-  "generatedAt": "2026-12-16T23:16:37.314Z",
+  "generatedAt": "2026-12-22T14:28:53.286Z",
   "totals": {
-    "plays": 501341,
-    "films": 42,
-    "posts": 124,
+    "plays": 508041,
+    "films": 47,
+    "posts": 139,
     "byPlatform": {
-      "tiktok": 29185,
-      "reels": 457451,
-      "shorts": 14705
+      "tiktok": 31838,
+      "reels": 461268,
+      "shorts": 14935
     }
   },
   "films": [
+    {
+      "slug": "spacex-trump-accounts",
+      "title": "Did your kid get free SpaceX stock?",
+      "style": "Stick-figure Explainer",
+      "series": null,
+      "poster": "/films/spacex-trump-accounts.jpg",
+      "date": "2026-12-21",
+      "plays": {
+        "tiktok": 144,
+        "reels": 146,
+        "shorts": 3
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7721885533990849800",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DhOie9lv3wI/",
+        "shorts": "https://youtube.com/shorts/i6sr6Evx2aQ"
+      },
+      "likes": 4,
+      "comments": 1,
+      "number": 47,
+      "total": 293,
+      "best": {
+        "platform": "reels",
+        "plays": 146
+      }
+    },
+    {
+      "slug": "christmas-storm",
+      "title": "The Christmas storm hits 35 states. Which day is the worst to travel?",
+      "style": "3D Map Explainer",
+      "series": null,
+      "poster": "/films/christmas-storm.jpg",
+      "date": "2026-12-20",
+      "plays": {
+        "tiktok": 205,
+        "reels": 1652,
+        "shorts": 2
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7721499585109134613",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DhL3IoiP34_/",
+        "shorts": "https://youtube.com/shorts/5KyoHM84TJE"
+      },
+      "likes": 11,
+      "comments": 1,
+      "number": 46,
+      "total": 1859,
+      "best": {
+        "platform": "reels",
+        "plays": 1652
+      }
+    },
+    {
+      "slug": "nutribullet-recall",
+      "title": "Why can a Nutribullet burn you?",
+      "style": "Exploded Teardown",
+      "series": null,
+      "poster": "/films/nutribullet-recall.jpg",
+      "date": "2026-12-19",
+      "plays": {
+        "tiktok": 139,
+        "reels": 1227,
+        "shorts": 0
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7721132885490748680",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DhJUU5aPMB4/",
+        "shorts": "https://youtube.com/shorts/HwB678SITJI"
+      },
+      "likes": 9,
+      "comments": 1,
+      "number": 45,
+      "total": 1366,
+      "best": {
+        "platform": "reels",
+        "plays": 1227
+      }
+    },
+    {
+      "slug": "apple-95",
+      "title": "Why does Apple owe you $95?",
+      "style": "Stick-figure Explainer",
+      "series": null,
+      "poster": "/films/apple-95.jpg",
+      "date": "2026-12-19",
+      "plays": {
+        "tiktok": 1979,
+        "reels": 142,
+        "shorts": 0
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7721063281439427847",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DhI1fh5Pk5v/",
+        "shorts": "https://youtube.com/shorts/WozHfRXiCX4"
+      },
+      "likes": 24,
+      "comments": 1,
+      "number": 44,
+      "total": 2121,
+      "best": {
+        "platform": "tiktok",
+        "plays": 1979
+      }
+    },
+    {
+      "slug": "santa-red",
+      "title": "Why does Santa wear red?",
+      "style": "Vintage Engraving Collage",
+      "series": null,
+      "poster": "/films/santa-red.jpg",
+      "date": "2026-12-16",
+      "plays": {
+        "tiktok": 186,
+        "reels": 650,
+        "shorts": 44
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7720044679034621192",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DhBxEJFvsDT/",
+        "shorts": "https://youtube.com/shorts/H8t5-IAqcBw"
+      },
+      "likes": 8,
+      "comments": 1,
+      "number": 43,
+      "total": 880,
+      "best": {
+        "platform": "reels",
+        "plays": 650
+      }
+    },
     {
       "slug": "jacky-liang-42-seconds",
       "title": "Jacky Liang: 42 seconds",
@@ -21,7 +151,7 @@
       "plays": {
         "tiktok": 418,
         "reels": 1690,
-        "shorts": 193
+        "shorts": 374
       },
       "links": {
         "tiktok": "https://www.tiktok.com/@haoli.ai/video/7718900630856682759",
@@ -31,7 +161,7 @@
       "likes": 102,
       "comments": 3,
       "number": 42,
-      "total": 2301,
+      "total": 2482,
       "best": {
         "platform": "reels",
         "plays": 1690
