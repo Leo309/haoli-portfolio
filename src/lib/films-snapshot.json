@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T14:30:47.664Z",
+  "generatedAt": "2026-12-23T14:32:01.311Z",
   "totals": {
     "plays": 508943,
     "films": 73,
@@ -11,6 +11,634 @@
     }
   },
   "films": [
+    {
+      "slug": "tractor-maker-insulted-wc",
+      "title": "The tractor maker who was insulted by Ferrari",
+      "style": "Hand-drawn watercolour",
+      "series": null,
+      "poster": "/films/tractor-maker-insulted-wc.jpg",
+      "date": "2027-01-03",
+      "plays": {
+        "tiktok": 0,
+        "reels": 0,
+        "shorts": 0
+      },
+      "links": {
+        "shorts": "https://youtube.com/shorts/-vIw6GNGELA"
+      },
+      "likes": 0,
+      "comments": 0,
+      "number": 73,
+      "total": 0,
+      "best": {
+        "platform": "tiktok",
+        "plays": 0
+      }
+    },
+    {
+      "slug": "started-as-something-else",
+      "title": "3 products that started as something else",
+      "style": "Stick-figure Explainer",
+      "series": null,
+      "poster": "/films/started-as-something-else.jpg",
+      "date": "2027-01-03",
+      "plays": {
+        "tiktok": 0,
+        "reels": 0,
+        "shorts": 0
+      },
+      "links": {
+        "shorts": "https://youtube.com/shorts/L-pgGyle1nc"
+      },
+      "likes": 0,
+      "comments": 0,
+      "number": 61,
+      "total": 0,
+      "best": {
+        "platform": "tiktok",
+        "plays": 0
+      }
+    },
+    {
+      "slug": "shot-then-gave-speech-wc",
+      "title": "The man who was shot in the chest and gave an 80-minute speech",
+      "style": "Hand-drawn watercolour",
+      "series": null,
+      "poster": "/films/shot-then-gave-speech-wc.jpg",
+      "date": "2027-01-02",
+      "plays": {
+        "tiktok": 0,
+        "reels": 0,
+        "shorts": 0
+      },
+      "links": {
+        "shorts": "https://youtube.com/shorts/uymaFREg8Xg"
+      },
+      "likes": 0,
+      "comments": 0,
+      "number": 72,
+      "total": 0,
+      "best": {
+        "platform": "tiktok",
+        "plays": 0
+      }
+    },
+    {
+      "slug": "tic-tac-zero-sugar",
+      "title": "Why Tic Tacs say 0 sugar when they are almost all sugar",
+      "style": "Stick-figure Explainer",
+      "series": null,
+      "poster": "/films/tic-tac-zero-sugar.jpg",
+      "date": "2027-01-02",
+      "plays": {
+        "tiktok": 0,
+        "reels": 0,
+        "shorts": 0
+      },
+      "links": {
+        "shorts": "https://youtube.com/shorts/vATrwP2q5lI"
+      },
+      "likes": 0,
+      "comments": 0,
+      "number": 60,
+      "total": 0,
+      "best": {
+        "platform": "tiktok",
+        "plays": 0
+      }
+    },
+    {
+      "slug": "organ-repairman-tuning-forks-wc",
+      "title": "The man who fixed a school organ and started an empire",
+      "style": "Hand-drawn watercolour",
+      "series": null,
+      "poster": "/films/organ-repairman-tuning-forks-wc.jpg",
+      "date": "2027-01-01",
+      "plays": {
+        "tiktok": 0,
+        "reels": 0,
+        "shorts": 0
+      },
+      "links": {
+        "shorts": "https://youtube.com/shorts/fLwm7GNCu9g"
+      },
+      "likes": 0,
+      "comments": 0,
+      "number": 71,
+      "total": 0,
+      "best": {
+        "platform": "tiktok",
+        "plays": 0
+      }
+    },
+    {
+      "slug": "pen-cap-hole",
+      "title": "Why your pen cap has a hole",
+      "style": "Stick-figure Explainer",
+      "series": null,
+      "poster": "/films/pen-cap-hole.jpg",
+      "date": "2027-01-01",
+      "plays": {
+        "tiktok": 0,
+        "reels": 0,
+        "shorts": 0
+      },
+      "links": {
+        "shorts": "https://youtube.com/shorts/bz4GvF3nzk0"
+      },
+      "likes": 0,
+      "comments": 0,
+      "number": 59,
+      "total": 0,
+      "best": {
+        "platform": "tiktok",
+        "plays": 0
+      }
+    },
+    {
+      "slug": "mechanic-toyota-rejected-wc",
+      "title": "The mechanic whose parts Toyota rejected",
+      "style": "Hand-drawn watercolour",
+      "series": null,
+      "poster": "/films/mechanic-toyota-rejected-wc.jpg",
+      "date": "2026-12-31",
+      "plays": {
+        "tiktok": 0,
+        "reels": 0,
+        "shorts": 0
+      },
+      "links": {
+        "shorts": "https://youtube.com/shorts/RO8sSqd8UKU"
+      },
+      "likes": 0,
+      "comments": 0,
+      "number": 70,
+      "total": 0,
+      "best": {
+        "platform": "tiktok",
+        "plays": 0
+      }
+    },
+    {
+      "slug": "iphone-941",
+      "title": "Why every iPhone ad says 9:41",
+      "style": "Stick-figure Explainer",
+      "series": null,
+      "poster": "/films/iphone-941.jpg",
+      "date": "2026-12-31",
+      "plays": {
+        "tiktok": 0,
+        "reels": 0,
+        "shorts": 0
+      },
+      "links": {
+        "shorts": "https://youtube.com/shorts/WAaNjp9DyAE"
+      },
+      "likes": 0,
+      "comments": 0,
+      "number": 58,
+      "total": 0,
+      "best": {
+        "platform": "tiktok",
+        "plays": 0
+      }
+    },
+    {
+      "slug": "capital-moved-to-colony-wc",
+      "title": "The country that moved its capital to its own colony",
+      "style": "Hand-drawn watercolour",
+      "series": null,
+      "poster": "/films/capital-moved-to-colony-wc.jpg",
+      "date": "2026-12-30",
+      "plays": {
+        "tiktok": 0,
+        "reels": 0,
+        "shorts": 0
+      },
+      "links": {
+        "shorts": "https://youtube.com/shorts/sWWjHDbvUkI"
+      },
+      "likes": 0,
+      "comments": 0,
+      "number": 69,
+      "total": 0,
+      "best": {
+        "platform": "tiktok",
+        "plays": 0
+      }
+    },
+    {
+      "slug": "heinz-57",
+      "title": "Why Heinz says 57 when it never had 57",
+      "style": "Stick-figure Explainer",
+      "series": null,
+      "poster": "/films/heinz-57.jpg",
+      "date": "2026-12-30",
+      "plays": {
+        "tiktok": 0,
+        "reels": 0,
+        "shorts": 0
+      },
+      "links": {
+        "shorts": "https://youtube.com/shorts/S2_QdC4ccrw"
+      },
+      "likes": 0,
+      "comments": 0,
+      "number": 57,
+      "total": 0,
+      "best": {
+        "platform": "tiktok",
+        "plays": 0
+      }
+    },
+    {
+      "slug": "reporter-who-escaped-wc",
+      "title": "The 25-year-old reporter who escaped a prison camp",
+      "style": "Hand-drawn watercolour",
+      "series": null,
+      "poster": "/films/reporter-who-escaped-wc.jpg",
+      "date": "2026-12-29",
+      "plays": {
+        "tiktok": 0,
+        "reels": 0,
+        "shorts": 0
+      },
+      "links": {
+        "shorts": "https://youtube.com/shorts/s8DcOOeCs1E"
+      },
+      "likes": 0,
+      "comments": 0,
+      "number": 68,
+      "total": 0,
+      "best": {
+        "platform": "tiktok",
+        "plays": 0
+      }
+    },
+    {
+      "slug": "kitkat-inside",
+      "title": "Why a Kit Kat is filled with broken Kit Kats",
+      "style": "Stick-figure Explainer",
+      "series": null,
+      "poster": "/films/kitkat-inside.jpg",
+      "date": "2026-12-29",
+      "plays": {
+        "tiktok": 0,
+        "reels": 0,
+        "shorts": 0
+      },
+      "links": {
+        "shorts": "https://youtube.com/shorts/2e839rSEyQg"
+      },
+      "likes": 0,
+      "comments": 0,
+      "number": 56,
+      "total": 0,
+      "best": {
+        "platform": "tiktok",
+        "plays": 0
+      }
+    },
+    {
+      "slug": "carpenter-three-fires-wc",
+      "title": "The carpenter whose workshop kept burning down",
+      "style": "Hand-drawn watercolour",
+      "series": null,
+      "poster": "/films/carpenter-three-fires-wc.jpg",
+      "date": "2026-12-28",
+      "plays": {
+        "tiktok": 0,
+        "reels": 0,
+        "shorts": 0
+      },
+      "links": {
+        "shorts": "https://youtube.com/shorts/XTnlPKBw2V8"
+      },
+      "likes": 0,
+      "comments": 0,
+      "number": 67,
+      "total": 0,
+      "best": {
+        "platform": "tiktok",
+        "plays": 0
+      }
+    },
+    {
+      "slug": "toblerone-lost-mountain",
+      "title": "Why Toblerone lost its mountain",
+      "style": "Stick-figure Explainer",
+      "series": null,
+      "poster": "/films/toblerone-lost-mountain.jpg",
+      "date": "2026-12-28",
+      "plays": {
+        "tiktok": 0,
+        "reels": 0,
+        "shorts": 0
+      },
+      "links": {
+        "shorts": "https://youtube.com/shorts/sa_Leq4-Aok"
+      },
+      "likes": 0,
+      "comments": 0,
+      "number": 55,
+      "total": 0,
+      "best": {
+        "platform": "tiktok",
+        "plays": 0
+      }
+    },
+    {
+      "slug": "lawyer-who-froze-wc",
+      "title": "The lawyer who froze in his first case and fled the courtroom",
+      "style": "Stick-figure Explainer",
+      "series": null,
+      "poster": "/films/lawyer-who-froze-wc.jpg",
+      "date": "2026-12-27",
+      "plays": {
+        "tiktok": 0,
+        "reels": 0,
+        "shorts": 0
+      },
+      "links": {
+        "shorts": "https://youtube.com/shorts/kHm7xlxaKGc"
+      },
+      "likes": 0,
+      "comments": 0,
+      "number": 66,
+      "total": 0,
+      "best": {
+        "platform": "tiktok",
+        "plays": 0
+      }
+    },
+    {
+      "slug": "sriracha-changed",
+      "title": "Why Sriracha doesn't taste the same anymore",
+      "style": "Stick-figure Explainer",
+      "series": null,
+      "poster": "/films/sriracha-changed.jpg",
+      "date": "2026-12-27",
+      "plays": {
+        "tiktok": 0,
+        "reels": 0,
+        "shorts": 0
+      },
+      "links": {
+        "shorts": "https://youtube.com/shorts/oBYKB5fY2BA"
+      },
+      "likes": 0,
+      "comments": 0,
+      "number": 54,
+      "total": 0,
+      "best": {
+        "platform": "tiktok",
+        "plays": 0
+      }
+    },
+    {
+      "slug": "richer-than-france-wc",
+      "title": "The country that was richer than France and Germany",
+      "style": "Hand-drawn watercolour",
+      "series": null,
+      "poster": "/films/richer-than-france-wc.jpg",
+      "date": "2026-12-26",
+      "plays": {
+        "tiktok": 0,
+        "reels": 0,
+        "shorts": 0
+      },
+      "links": {
+        "shorts": "https://youtube.com/shorts/4RXjAE5QRbg"
+      },
+      "likes": 0,
+      "comments": 0,
+      "number": 65,
+      "total": 0,
+      "best": {
+        "platform": "tiktok",
+        "plays": 0
+      }
+    },
+    {
+      "slug": "wd40-no-patent",
+      "title": "Why WD-40 never patented its formula",
+      "style": "Stick-figure Explainer",
+      "series": null,
+      "poster": "/films/wd40-no-patent.jpg",
+      "date": "2026-12-26",
+      "plays": {
+        "tiktok": 0,
+        "reels": 0,
+        "shorts": 0
+      },
+      "links": {
+        "shorts": "https://youtube.com/shorts/3jcZ2CDyaX8"
+      },
+      "likes": 0,
+      "comments": 0,
+      "number": 53,
+      "total": 0,
+      "best": {
+        "platform": "tiktok",
+        "plays": 0
+      }
+    },
+    {
+      "slug": "wounded-pharmacist-syrup-wc",
+      "title": "The wounded soldier who invented a syrup to quit morphine",
+      "style": "Hand-drawn watercolour",
+      "series": null,
+      "poster": "/films/wounded-pharmacist-syrup-wc.jpg",
+      "date": "2026-12-25",
+      "plays": {
+        "tiktok": 0,
+        "reels": 0,
+        "shorts": 0
+      },
+      "links": {
+        "shorts": "https://youtube.com/shorts/-3lad-5IcJ0"
+      },
+      "likes": 0,
+      "comments": 0,
+      "number": 64,
+      "total": 0,
+      "best": {
+        "platform": "tiktok",
+        "plays": 0
+      }
+    },
+    {
+      "slug": "costco-hot-dog",
+      "title": "Why Costco's hot dog is still $1.50",
+      "style": "Stick-figure Explainer",
+      "series": null,
+      "poster": "/films/costco-hot-dog.jpg",
+      "date": "2026-12-25",
+      "plays": {
+        "tiktok": 0,
+        "reels": 0,
+        "shorts": 0
+      },
+      "links": {
+        "shorts": "https://youtube.com/shorts/GpO6YLjW7Xs"
+      },
+      "likes": 0,
+      "comments": 0,
+      "number": 52,
+      "total": 0,
+      "best": {
+        "platform": "tiktok",
+        "plays": 0
+      }
+    },
+    {
+      "slug": "brothers-split-a-town-wc",
+      "title": "The two brothers whose feud split a town in half",
+      "style": "Hand-drawn watercolour",
+      "series": null,
+      "poster": "/films/brothers-split-a-town-wc.jpg",
+      "date": "2026-12-24",
+      "plays": {
+        "tiktok": 0,
+        "reels": 0,
+        "shorts": 0
+      },
+      "links": {
+        "shorts": "https://youtube.com/shorts/8kYBnzBfv-M"
+      },
+      "likes": 0,
+      "comments": 0,
+      "number": 63,
+      "total": 0,
+      "best": {
+        "platform": "tiktok",
+        "plays": 0
+      }
+    },
+    {
+      "slug": "pringles-not-a-chip",
+      "title": "Why Pringles argued in court it is not a chip",
+      "style": "Stick-figure Explainer",
+      "series": null,
+      "poster": "/films/pringles-not-a-chip.jpg",
+      "date": "2026-12-24",
+      "plays": {
+        "tiktok": 0,
+        "reels": 0,
+        "shorts": 0
+      },
+      "links": {
+        "shorts": "https://youtube.com/shorts/BQ-MFhR3dRM"
+      },
+      "likes": 0,
+      "comments": 0,
+      "number": 51,
+      "total": 0,
+      "best": {
+        "platform": "tiktok",
+        "plays": 0
+      }
+    },
+    {
+      "slug": "pirates-ransom-too-low-wc",
+      "title": "The hostage who told his kidnappers his ransom was too low",
+      "style": "Hand-drawn watercolour",
+      "series": null,
+      "poster": "/films/pirates-ransom-too-low-wc.jpg",
+      "date": "2026-12-23",
+      "plays": {
+        "tiktok": 0,
+        "reels": 0,
+        "shorts": 0
+      },
+      "links": {
+        "shorts": "https://youtube.com/shorts/_Fq6WQrAvFQ"
+      },
+      "likes": 0,
+      "comments": 0,
+      "number": 62,
+      "total": 0,
+      "best": {
+        "platform": "tiktok",
+        "plays": 0
+      }
+    },
+    {
+      "slug": "nintendo-bitter",
+      "title": "Why Nintendo made its games taste terrible",
+      "style": "Stick-figure Explainer",
+      "series": null,
+      "poster": "/films/nintendo-bitter.jpg",
+      "date": "2026-12-23",
+      "plays": {
+        "tiktok": 0,
+        "reels": 0,
+        "shorts": 0
+      },
+      "links": {
+        "shorts": "https://youtube.com/shorts/5wh8KUeaGJc"
+      },
+      "likes": 0,
+      "comments": 0,
+      "number": 50,
+      "total": 0,
+      "best": {
+        "platform": "tiktok",
+        "plays": 0
+      }
+    },
+    {
+      "slug": "gunfight-over-a-sign",
+      "title": "The gas station owner who got in a gunfight over a sign",
+      "style": "Stick-figure Explainer",
+      "series": null,
+      "poster": "/films/gunfight-over-a-sign.jpg",
+      "date": "2026-12-22",
+      "plays": {
+        "tiktok": 269,
+        "reels": 0,
+        "shorts": 45
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7722251615847075090",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DhRE4tBvDfD/",
+        "shorts": "https://youtube.com/shorts/145EhzRiyvc"
+      },
+      "likes": 6,
+      "comments": 0,
+      "number": 49,
+      "total": 314,
+      "best": {
+        "platform": "tiktok",
+        "plays": 269
+      }
+    },
+    {
+      "slug": "xbox-live-down",
+      "title": "Xbox Live went down. Why couldn't you play games you already paid for?",
+      "style": "Stick-figure Explainer",
+      "series": null,
+      "poster": "/films/xbox-live-down.jpg",
+      "date": "2026-12-22",
+      "plays": {
+        "tiktok": 482,
+        "reels": 0,
+        "shorts": 106
+      },
+      "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7722177955618655496",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DhQkTrAP5vG/",
+        "shorts": "https://youtube.com/shorts/HE01j8idqLQ"
+      },
+      "likes": 8,
+      "comments": 0,
+      "number": 48,
+      "total": 588,
+      "best": {
+        "platform": "tiktok",
+        "plays": 482
+      }
+    },
     {
       "slug": "spacex-trump-accounts",
       "title": "Did your kid get free SpaceX stock?",
@@ -1202,32 +1830,5 @@
       }
     }
   ],
-  "warnings": [
-    "No film folder mapped for \"Xbox Live 宕机，为什么买断的游戏也打不开？\"",
-    "No film folder mapped for \"加油站老板为一块路牌和人枪战\"",
-    "No film folder mapped for \"Nintendo 为什么把游戏卡做得很难吃？\"",
-    "No film folder mapped for \"Pringles 为什么在法庭上说自己不是薯片？\"",
-    "No film folder mapped for \"Costco 热狗为什么还是 $1.50？\"",
-    "No film folder mapped for \"WD-40 为什么从不申请专利？\"",
-    "No film folder mapped for \"Sriracha 为什么味道变了？\"",
-    "No film folder mapped for \"Toblerone 为什么没了那座山？\"",
-    "No film folder mapped for \"Kit Kat 里面为什么是碎 Kit Kat？\"",
-    "No film folder mapped for \"Heinz 从没有过 57 种，为什么写 57？\"",
-    "No film folder mapped for \"iPhone 广告为什么都是 9:41？\"",
-    "No film folder mapped for \"笔帽上为什么有个洞？\"",
-    "No film folder mapped for \"Tic Tac 几乎全是糖，为什么写 0 糖？\"",
-    "No film folder mapped for \"3 个一开始是别的东西的产品\"",
-    "No film folder mapped for \"嫌海盗赎金开得太低的年轻人\"",
-    "No film folder mapped for \"吵翻后把小镇分成两半的兄弟\"",
-    "No film folder mapped for \"受伤的药剂师和他的糖浆\"",
-    "No film folder mapped for \"曾经比法国德国还富的国家\"",
-    "No film folder mapped for \"第一个案子就僵住、逃出法庭的律师\"",
-    "No film folder mapped for \"作坊烧了三次的木匠\"",
-    "No film folder mapped for \"从战俘营逃出来的 25 岁记者\"",
-    "No film folder mapped for \"把首都搬到自己殖民地的国家\"",
-    "No film folder mapped for \"零件被 Toyota 退货的修理工\"",
-    "No film folder mapped for \"修好一台学校风琴、做出一个帝国的人\"",
-    "No film folder mapped for \"胸口中枪还讲了 80 分钟的人\"",
-    "No film folder mapped for \"被 Ferrari 羞辱的拖拉机厂老板\""
-  ]
+  "warnings": []
 }
