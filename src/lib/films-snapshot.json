@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T14:32:01.311Z",
+  "generatedAt": "2026-12-24T01:33:18.644Z",
   "totals": {
-    "plays": 508943,
+    "plays": 509607,
     "films": 73,
     "posts": 217,
     "byPlatform": {
       "tiktok": 32589,
-      "reels": 461268,
+      "reels": 461932,
       "shorts": 15086
     }
   },
@@ -552,6 +552,8 @@
         "shorts": 0
       },
       "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7722271488459656456",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DhTppbLhDBD/",
         "shorts": "https://youtube.com/shorts/_Fq6WQrAvFQ"
       },
       "likes": 0,
@@ -576,6 +578,8 @@
         "shorts": 0
       },
       "links": {
+        "tiktok": "https://www.tiktok.com/@haoli.ai/video/7722238748867562759",
+        "reels": "https://www.instagram.com/haoli.ai/reel/DhTAcXLBeUg/",
         "shorts": "https://youtube.com/shorts/5wh8KUeaGJc"
       },
       "likes": 0,
@@ -596,7 +600,7 @@
       "date": "2026-12-22",
       "plays": {
         "tiktok": 269,
-        "reels": 0,
+        "reels": 185,
         "shorts": 45
       },
       "links": {
@@ -607,7 +611,7 @@
       "likes": 6,
       "comments": 0,
       "number": 49,
-      "total": 314,
+      "total": 499,
       "best": {
         "platform": "tiktok",
         "plays": 269
@@ -622,7 +626,7 @@
       "date": "2026-12-22",
       "plays": {
         "tiktok": 482,
-        "reels": 0,
+        "reels": 479,
         "shorts": 106
       },
       "links": {
@@ -633,7 +637,7 @@
       "likes": 8,
       "comments": 0,
       "number": 48,
-      "total": 588,
+      "total": 1067,
       "best": {
         "platform": "tiktok",
         "plays": 482
